@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 15:10:06",
+  "updated_at": "2026-12-01 23:07:03",
   "games": {
     "genshin": {
       "versions": [
@@ -102,6 +102,13 @@
       ],
       "leaks": [
         {
+          "title": "4.7版本活動躍遷（其二）",
+          "summary": "活動開始:0 結束:0 開拓者，您好： 限定五星角色「星神★阿哈（歡愉•量子）」與限定五星光錐「當第一聲『阿哈』響起（歡愉）」躍遷成功機率限時提升，四星角色「艾絲妲（同諧•火）」、「玲可（豐饒•量子）」、「馭空（同諧•虛數）」與四星光錐「宇宙市場趨勢（存護）」、「天才們的休憩（智識）」、「黑夜如影隨行（巡獵）」躍遷成功機率限時提升，躍遷時間為2026/11/11 4.7版本更新後 - 2026/12/22 15:00 (伺服器時間)。限定五星角色「黃泉（虛無•雷）」、「丹恆•飲月（毀滅•虛數）」、「景元（智識•雷）」與限定五星光錐「行於流逝的岸（虛無）」、「比陽光更明亮的（毀滅",
+          "confidence": "高",
+          "date": "2026-12-01",
+          "url": "https://www.hoyolab.com/article/47618004"
+        },
+        {
           "title": "「帕姆展覽館 | 此刻，將群星付之一笑•其二」",
           "summary": "活動開始:0 結束:0 「出發吧。用我們的聲音，去改寫銀河的未來。」",
           "confidence": "高",
@@ -135,13 +142,6 @@
           "confidence": "高",
           "date": "2026-11-22",
           "url": "https://www.hoyolab.com/article/47526861"
-        },
-        {
-          "title": "限定五星角色登入即領",
-          "summary": "活動開始:0 結束:0 開拓者好呀～4.8版本更新後至5.0版本結束前，登入遊戲即可領取限定五星角色「耀嘉音（同諧•量子）」×1及其直升 60 級養成素材補給！",
-          "confidence": "高",
-          "date": "2026-11-20",
-          "url": "https://www.hoyolab.com/article/47507004"
         }
       ]
     },
@@ -174,46 +174,46 @@
       ],
       "leaks": [
         {
-          "title": "「點映返禮」活動說明",
-          "summary": "活動開始:0 結束:0 【活動時間】 3.4版本更新後 - 2027/01/13 05:59（UTC+8） 【活動說明】 • 活動期間，繩匠購買[菲林底片]、[麗都城募]、現金[禮包]、[繩網會員]等均可獲得一定數量的紀念票根，累計獲得紀念票根可解鎖對應等級獎勵。 • 活動期間，繩匠可獲得的紀念票根數量上限為15000。 • 紀念票根為活動限時道具，僅可在本次活動期間獲得與使用，活動結束後將清空。 【紀念票根換算規則說明】",
+          "title": "「卓越搭檔」上新說明",
+          "summary": "活動開始:0 結束:0 親愛的繩匠： 「卓越搭檔」上新！3.4版本更新後，S級邦布[夢遊布]將永久加入邦布頻道。 【調頻說明】 • 在邦布頻道進行調頻前，繩匠須在本頻道中指定1個S級邦布，當調頻獲得S級邦布時，必定為所指定的S級邦布。 • 繩匠指定S級邦布後，可隨時更換目標，已調頻次數不會重置，保底將會繼承。 ※ 本頻道屬於「邦布頻道」，在本頻道中的調頻保底次數會一直累計在「邦布頻道」中。「邦布頻道」與其他頻道的調頻保底次數相互獨立計算，互不影響。 ※ 更多調頻資訊可點擊調頻介面左下角「詳情」按鈕查看。",
           "confidence": "高",
-          "date": "2026-11-30",
-          "url": "https://www.hoyolab.com/article/47607877"
+          "date": "2026-12-01",
+          "url": "https://www.hoyolab.com/article/47620030"
         },
         {
-          "title": "3.4版本限時頻道",
-          "summary": "活動開始:0 結束:0 親愛的繩匠： 本期代理人與音擎調頻活動時間為：3.4版本更新後 - 2027/01/12 14:59（伺服器時間），包含如下內容： 「燃夜為晝」調頻活動 活動期間，限定S級代理人[挽晝(燎源·鋒御)]的調頻獲得機率將大幅提升！ 「蜃炎夢火」調頻活動 活動期間，限定S級音擎[蜃炎夢火(鋒御)]的調頻獲得機率將大幅提升！ 「璨光清音」調頻活動 活動期間，限定S級代理人[知更鳥(以太·防護)]的調頻獲得機率將大幅提升！",
+          "title": "3.4版本「麗都城募」說明",
+          "summary": "活動開始:0 結束:0 親愛的繩匠： 活動期間，繩匠可以在「麗都城募」中，透過提升城募等級獲得豐厚獎勵！ 解鎖「成長計劃」，更可立即獲得[菲林]×680與專屬頭像[星海攜行]。解鎖「典藏計劃」，還可額外立即獲得[菲林]×208、「導覽套件」、[音擎主控晶片]、[諧振核心儀]與[以太電池]獎勵！ 解鎖「成長計劃」或「典藏計劃」後透過提升城募等級還可獲得專屬名片[星際冒險之旅]、[音擎主控晶片]、[諧振核心儀]、[「倉鼠籠」存取器]、養成材料等獎勵！其中養成材料獎勵繩匠可自選欲取得的類型。 【活動時間】",
           "confidence": "高",
-          "date": "2026-11-30",
-          "url": "https://www.hoyolab.com/article/47607045"
+          "date": "2026-12-01",
+          "url": "https://www.hoyolab.com/article/47619957"
         },
         {
-          "title": "3.4版本「長日終盡」預先下載開啟&更新通知",
-          "summary": "活動開始:0 結束:0 親愛的繩匠： 3.4版本預先下載現已開啟，繩匠可按照如下指引提前下載部分資源，在版本更新維護結束後可更快進入遊戲。 【預先下載時間】 2026/11/30 12:00 - 2026/12/02 05:50（UTC+8） 【預先下載說明】 ● PC 預先下載資源檔案大小約 7 GB。 ● 行動裝置（Android及iOS） 預先下載資源檔案大小約 4 GB。 ● PS5™及PS5™ Pro 預先下載資源檔案大小約 38 GB。 ● Xbox Series X|S 預先下載資源檔案大小約 24 GB。 ※由於下載資源較大，還請繩匠預留充分的裝置空間，並在Wi",
+          "title": "「全新放送」活動說明",
+          "summary": "活動開始:0 結束:0 【活動時間】 3.4版本更新後 - 2027/01/12 03:59（伺服器時間） 【參與條件】 繩網等級≥5級，完成主線序章「兔與繩」並解鎖「活動」功能後即可參與。 【活動說明】 • 「全新放送」活動期間，累計登入7天即可獲得[加密母帶]×10！",
           "confidence": "高",
-          "date": "2026-11-30",
-          "url": "https://www.hoyolab.com/article/47606997"
+          "date": "2026-12-01",
+          "url": "https://www.hoyolab.com/article/47619881"
         },
         {
-          "title": "V3.4點映返禮&慶典特惠",
-          "summary": "活動開始:0 結束:0 繩匠好！本期帶來了3.4版本限時活動「點映返禮」、全新時裝等更新情報，一起來看看吧！",
+          "title": "「特別訪客」活動說明",
+          "summary": "活動開始:0 結束:0 【活動時間】 3.4版本更新後 - 2027/02/24 05:59（UTC+8） 【參與條件】 繩網等級≥5級，完成主線序章「兔與繩」並解鎖「活動」功能後即可參與。 【活動說明】 • 「特別訪客」活動期間，登入即可獲得限定S級代理人[知更鳥]，並同時獲得可提升代理人至40級的養成補給、驅動光碟「雲巋如我」2件套裝和「雪兔夢遊仙境」4件套裝！ ※活動中獲得的驅動光碟將在獲得時預設鎖定（手動解鎖後可以使用拆解功能），主屬性均為代理人的推薦屬性。",
           "confidence": "高",
-          "date": "2026-11-30",
-          "url": "https://www.hoyolab.com/article/47607228"
+          "date": "2026-12-01",
+          "url": "https://www.hoyolab.com/article/47619805"
         },
         {
-          "title": "《絕區零》知更鳥角色展示｜幕間飛行",
-          "summary": "活動開始:0 結束:0 喜怒哀懼，夢幻泡影。 在光暗交錯之間，墜入下一幕故事——不必再做準備，且隨心聲前行。 ▼YouTube ▼預約3.4版本領菲林和紀念名片！ https://hoyo.link/5yqHKFHnS",
+          "title": "獨家紀聞｜長日終盡",
+          "summary": "活動開始:0 結束:0 願天空澄澈，燈塔長明。 主線第三季第五章，將於12月2日正式開啟！ ▼預約3.4版本領菲林和紀念名片！ https://hoyo.link/5yqHKFHnS",
           "confidence": "高",
-          "date": "2026-11-30",
-          "url": "https://www.hoyolab.com/article/47606971"
+          "date": "2026-12-01",
+          "url": "https://www.hoyolab.com/article/47621105"
         },
         {
-          "title": "《絕區零》3.4版本亮點速覽",
-          "summary": "活動開始:0 結束:0 《絕區零》3.4版本「長日終盡」即將上線，全新虛狩、首位結使代理人「挽晝」即將登場！ 《絕區零》x《崩壞：星穹鐵道》聯動活動也將同步上線，「知更鳥」、「卡芙卡」即將登場！ 3.4&3.5版本持續期間，所有玩家均可登入免費領取限定聯動S級代理人「知更鳥」及其直升40級材料包和主屬性訂製驅動光碟一套。 即日起參與特定活動，還可獲得加密母帶×10、邦布券×10，另有總計2480菲林及聯動主角配飾等好禮！ 兌換碼：ZZZHSRCOLLAB ▼YouTube",
+          "title": "New Eridan Vol.08 I 晴夜閒遊",
+          "summary": "活動開始:0 結束:0 繩匠們好！ 本期為大家帶來的是「挽晝」全新多形象時裝「晴夜閒遊」的介紹，一起來看看吧！",
           "confidence": "高",
-          "date": "2026-11-29",
-          "url": "https://www.hoyolab.com/article/47600285"
+          "date": "2026-12-01",
+          "url": "https://www.hoyolab.com/article/47620815"
         }
       ]
     },
@@ -346,18 +346,18 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQnM0WnZxRXdYS1JfR3RZdjdkTWhVWHN6SEhTNXROc1F1eTJKT25Pd0hNWnJoVWF4My1ZaW13dlAxend3Z0FsYzRsY2lQTjZ6Y3o2c3FTS0Y?oc=5"
         },
         {
-          "title": "《明日方舟：終末地》11月25日推全新版本！6星幹員「小刻」登場 2.0將開放羅德島探索 - 上報Up Media",
-          "summary": "《明日方舟：終末地》11月25日推全新版本！6星幹員「小刻」登場 2.0將開放羅德島探索 上報Up Media",
+          "title": "《明日方舟：終末地》把統一布丁變成「甜蜜補給」？官方預告聯名企劃，合作內容即將揭曉 - SouNova 少女星",
+          "summary": "《明日方舟：終末地》把統一布丁變成「甜蜜補給」？官方預告聯名企劃，合作內容即將揭曉 SouNova 少女星",
           "confidence": "中",
           "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LT2lnc3BmTkUwRUJiNDVxVk5HeUtQNWxMU1lSQktmT2J0S19qVzZqYThIZjhyMmVpMjloVUVkTUpGUV9Pa0pTaEN3dXlaY3l3NmdWd1duOEY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQXzdVenRuMjl3RW1QSmdWMjVKdFJGRlhXTDRXTWx2WXFPd29RbGFqUl82cDVCaGNMSkVHTzVUQW42VzhpWG1HQ1BhNkU2c1pYYWZ5YkpiMkZqLTJieDk2UG1rZWhzS0J3ODZGM2F0aklLTkNtbDhZYUhvaUh6LTM1SmhfM3E?oc=5"
         },
         {
-          "title": "《明日方舟：終末地》全新版本「穿越甚大蘑境與你相逢」11/25 上線 公開 2.0 版本前瞻內容 - CMoney",
-          "summary": "《明日方舟：終末地》全新版本「穿越甚大蘑境與你相逢」11/25 上線 公開 2.0 版本前瞻內容 CMoney",
+          "title": "Arknights: Endfield sets free ‘Meeting You in the World o’Shrooms’ update for November 25th - Inven Global",
+          "summary": "Arknights: Endfield sets free ‘Meeting You in the World o’Shrooms’ update for November 25th Inven Global",
           "confidence": "中",
           "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYUGZ3Ql9CWE9sRnUzdFRPX3NuNTVRd25DNGY5dUhqTzh6VWVhakk5YjgzUzM2Tldvd1R4azJ6MUZyOHF2TEluRjhpZlZXTEhBQm1HYjFFOWw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVZUdXJWeUladXU1QUkyY1RpN1RTN0sya0R2NXFtdGF1QTNudGxpb3dOQm9rLVplX05FWE5XUjQ2ek9GMnBoMGhReVZkM2lkZXJVMElROV9XUXZiZ185TW9pQlZkX1doUE9kX1ZCZDZfMjNQNFNFamhZRzZZdEJ0R0ZsbFJIdTk5ajNWc21fb1Yzdng0M3Y5QUVoMlVKdTY0TXRjQ0s2LUVWUlpnVWFZZmJ4VkRSZG9lcmlNSHpBU3cya3YwQ2QzSUNn?oc=5"
         }
       ]
     },
@@ -390,11 +390,32 @@
       ],
       "leaks": [
         {
-          "title": "Everything revealed for Neverness to Everness Version 1.5–Exe, Elyms, vehicles, events - GosuGamers",
-          "summary": "Everything revealed for Neverness to Everness Version 1.5–Exe, Elyms, vehicles, events GosuGamers",
+          "title": "NTE codes November 2026 - Eurogamer.net",
+          "summary": "NTE codes November 2026 Eurogamer.net",
           "confidence": "中",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOTBhUWNkOEtnYjBzdnRfa2xlLXRYVkN6Z3o3UThCNUsxVmtiX2ZzXzh6Q3VTb2NUY2U1dTN1LUxpSjY3OGQ4eWlCMFdrSUZBY0YzNjBYNTdWM1VnT2N6TU1uaERLNHlXQjBod1BwZFFWa0RsZk9ZRHN3TlAxVlpKbGFNNEZkYkdOcmxFNmp0ZkJCMGI4NWFkRzNpeE0zVlhES1Fob1RCYUMyd0w4Wmk4MEZ6QkVVVGNvMnBUMVpuMzhWRnY4QzVSMDk3ZEFQbGxn?oc=5"
+          "date": "2026-11-14",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWDVJUEVNUV9IN1pDbnhvek1wd0NSalZIaUpsa05rcGZYendsRFJ1dEhJQndhXzJTTFJvQzIzVF84QXQtRllPb0IyeWVZZllDQS05cjZ2N053NDl3OWtHS0dTWnlvbXh2?oc=5"
+        },
+        {
+          "title": "All active Neverness to Everness codes list - Polygon.com",
+          "summary": "All active Neverness to Everness codes list Polygon.com",
+          "confidence": "中",
+          "date": "2026-11-12",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qdjk2RFhWMVBHdXdib2tmWFV4M2lGcWZxbXFSYnZILU0tdnlUekNyeXNmY0xCbE43LUZDeTBWclVfdjN1V2JQSmd3TURZUTNIdjdFRDM2ZWNfNkhOMHVzc3dYZEtPYXg1akVqRjhTWnFpTmVtckpkSzVCcw?oc=5"
+        },
+        {
+          "title": "《異環》1.5 版本「致電，空想迷數」開啟全新S 級角色「曳爾沐」登場《NTE: Neverness to Everness》 - GNN 新聞網",
+          "summary": "《異環》1.5 版本「致電，空想迷數」開啟全新S 級角色「曳爾沐」登場《NTE: Neverness to Everness》 GNN 新聞網",
+          "confidence": "中",
+          "date": "2026-11-11",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jY0t3YlBPRFQ0SWl3WldvNmNqdE1GTnRrcmtGZlFYN091VF9VX1ZMQXBVX1FxVGV0WWRud2VnYkMwcFJTdUU3UTZGTEYwRUt6eF9QcTZ4Y0s?oc=5"
+        },
+        {
+          "title": "Version 1.5 [Once Upon a Glitched Call] Patch Notes - NTE",
+          "summary": "Version 1.5 [Once Upon a Glitched Call] Patch Notes NTE",
+          "confidence": "中",
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1heVhmWHNCYU5UTUNpY25fQktHMFgzQkREVTF3aUdFUlcyRDhYQ1otRXdKYVQzbXFCTkNsN0F1emUyd1hRaEJwT19GNk1mOUlGQTdvYVlfaW5LUHY2TWFBQXc3cy1SeS1wcTBkdG05Vi1GOTRZZU9XekdPb0hsMUE?oc=5"
         },
         {
           "title": "【異環】公測前瞻懶人包💥▸開服版本超過470抽！S級角色免費送滿6+5？限定卡池「絕對不歪」！自選S別選錯！卡池抽取建議？三測玩家帶你快速吸收！ ▹璐洛洛 - 電腦王阿達",
@@ -402,6 +423,13 @@
           "confidence": "中",
           "date": "2026-10-21",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10VzNqQU0zb1dyZ0haTDFDd196NVRwRWRiWWwtbjdPNVZOdnkxN0lnR2pna0g5Q25ZOXZuc1VtMjh6ZnNvY19IcHYwOUZ0RDlYTlE?oc=5"
+        },
+        {
+          "title": "《異環》全新角色「明音凜」登場將攜手「光泉茉莉茶園」推出跨界合作活動《Neverness to Everness》 - GNN 新聞網",
+          "summary": "《異環》全新角色「明音凜」登場將攜手「光泉茉莉茶園」推出跨界合作活動《Neverness to Everness》 GNN 新聞網",
+          "confidence": "中",
+          "date": "2026-10-21",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NOEQ4TEk1YVpkeUpqYUZicjA3SFlCWU5JRkp4dkVRRVRpeDRzNVRTZVFlNWdjR1I3Rkh0VXhUUWRzZUpGMUY2OFR1OExVdHRpMXpORkQ5OTM?oc=5"
         }
       ]
     },
