@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 14:52:07",
+  "updated_at": "2026-12-06 14:39:47",
   "games": {
     "genshin": {
       "versions": [
@@ -30,6 +30,20 @@
       ],
       "leaks": [
         {
+          "title": "角色技能展示——「霜冕昭蘇」·安娜絲塔夏",
+          "summary": "活動開始:0 結束:0 「我的君主，我那冷峻的女皇啊…」 那些與妳同歷苦寒的人，都在追隨著妳走向長夜的盡頭…黎明，將為妳俯首。 「極夜初曉時」活動祈願將於12月16日7.3版本更新後開放，「霜冕昭蘇·安娜絲塔夏(冰)」的祈願抽取機率將大幅提升！",
+          "confidence": "高",
+          "date": "2026-12-06",
+          "url": "https://www.hoyolab.com/article/47695382"
+        },
+        {
+          "title": "她的「枷鎖」、她的「慈愛」——安娜絲塔夏軼事",
+          "summary": "活動開始:0 結束:0 有人說，女皇的眼眸裡映著至冬每一寸苦寒的大地…她必須做出最正確的決斷，哪怕顯得冷酷，甚至凌厲。 但那些仍願親近她的子民，總能透過這些決斷，看見她未曾言明的溫柔。 或許，「愛」不在於給予者如何言說，而在於被愛著的生靈，是否真切地感受到了那份心意。",
+          "confidence": "高",
+          "date": "2026-12-05",
+          "url": "https://www.hoyolab.com/article/47682678"
+        },
+        {
           "title": "《原神》·提瓦特紀念站現已上線！",
           "summary": "活動開始:0 結束:0 >>點擊參與活動<< 「果殼裡的提瓦特」——這是一本收錄了開發團隊一路走來見聞與故事的紀念冊，也期待著與每一位旅行者共同記錄屬於提瓦特的時光印記。 ● 紀念書廊現已開放「旅行者」、「派蒙」兩個篇章，後續篇章將陸續免費開放，敬請期待。 〓活動時間〓 2026年12月04日（UTC+8）起 〓參與條件〓 冒險等階≥1級的旅行者即可參與活動 〓活動注意事項〓 1.請各位旅行者登入HoYoverse通行證並綁定《原神》中的遊戲角色參與活動。 2.本網站呈現內容與畫面均為開發過程中資料，與遊戲實際內容可能存在差異，請以遊戲內實際上線內容為準。 3.本網站內容版權歸",
           "confidence": "高",
@@ -56,20 +70,6 @@
           "confidence": "高",
           "date": "2026-12-04",
           "url": "https://www.hoyolab.com/article/47654973"
-        },
-        {
-          "title": "7.3版本活動日曆",
-          "summary": "活動開始:0 結束:0 點擊查看圖片即時掌握版本福利",
-          "confidence": "高",
-          "date": "2026-12-04",
-          "url": "https://www.hoyolab.com/article/47665080"
-        },
-        {
-          "title": "7.3版本「她所眷愛的世界」活動匯總｜原神",
-          "summary": "活動開始:0 結束:0 《原神》7.3版本「她所眷愛的世界」將於2026年12月16日上線，感謝各位旅行者的支持與陪伴~ （*開發中內容，請以實際上線內容為準。）",
-          "confidence": "高",
-          "date": "2026-12-04",
-          "url": "https://www.hoyolab.com/article/47663960"
         }
       ]
     },
@@ -174,6 +174,13 @@
       ],
       "leaks": [
         {
+          "title": "Fairy獨家情報｜「帶來太陽的人」",
+          "summary": "活動開始:0 結束:0 *本篇內容包含部分劇透，建議繩匠優先完成主線第三季第五章劇情以獲得最佳閱覽體驗。 「我無法為人們驅散所有的黑暗，但至少……我還可以告訴那些身陷黑暗之中的人們……該向何處前行。」",
+          "confidence": "高",
+          "date": "2026-12-06",
+          "url": "https://www.hoyolab.com/article/47695381"
+        },
+        {
           "title": "animate Gratte聯動活動詳細資訊",
           "summary": "活動開始:0 結束:0 《絕區零》與animate Gratte的聯動即將開始！我們為各位繩匠準備了本次聯動的詳細情報： ▼聯動時間 2026年12月9日（三）-2027年1月3日（日） ▼聯動地點 animate Gratte 西門站（台北市中正區中華路一段51-1號B1商店街 西門地下市4&5號專櫃） animate香港（香港九龍旺角彌敦道700號 T.O.P This is Our Place 三樓311A號舖） ▼聯動詳細規則",
           "confidence": "高",
@@ -207,13 +214,6 @@
           "confidence": "高",
           "date": "2026-12-04",
           "url": "https://www.hoyolab.com/article/47654971"
-        },
-        {
-          "title": "🎁虛狩&結使代理人「挽晝」實裝紀念活動",
-          "summary": "活動開始:0 結束:0 冷靜自律的艾爾妲 開朗活潑的林德薇恩 聰明穩重的德蕾琪娜 肩負起羅斯凱利法重任的她們， 在忙碌之餘，也該稍作休息啦！ 繩匠們，不妨陪挽晝們一起放鬆片刻吧～ ▼選項 ▼參與方式 追蹤官方帳號並投票 ▼獎品 20美元亞馬遜代金券×10 百味王國系列 邦布迷你模型（隨機款）×50 GSC POP UP PARADE SP 鈴/哲（隨機）×10 ▼活動時間 12月3日 - 12月9日 ▼活動規則",
-          "confidence": "高",
-          "date": "2026-12-03",
-          "url": "https://www.hoyolab.com/article/47643023"
         }
       ]
     },
@@ -318,13 +318,6 @@
       ],
       "leaks": [
         {
-          "title": "2026 App Store Awards 獲獎作品出爐《明日方舟：終末地》獲選年度iPad 遊戲《Arknights: Endfield》 - GNN 新聞網",
-          "summary": "2026 App Store Awards 獲獎作品出爐《明日方舟：終末地》獲選年度iPad 遊戲《Arknights: Endfield》 GNN 新聞網",
-          "confidence": "中",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MNXZGckQwUGV2dW84eDhrNDdCT2taTDZMT3VEbXNHZC1WQVoyMnJVMVBTc0NTTk9xY05JMHZSMi0zam1Ld1Q4SmMzSm9BcndyenB1cjk4R3g?oc=5"
-        },
-        {
           "title": "Arknights: Endfield New Update And Version 2.0 News - OpenCritic",
           "summary": "Arknights: Endfield New Update And Version 2.0 News OpenCritic",
           "confidence": "中",
@@ -337,6 +330,13 @@
           "confidence": "中",
           "date": "2026-11-23",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQnM0WnZxRXdYS1JfR3RZdjdkTWhVWHN6SEhTNXROc1F1eTJKT25Pd0hNWnJoVWF4My1ZaW13dlAxend3Z0FsYzRsY2lQTjZ6Y3o2c3FTS0Y?oc=5"
+        },
+        {
+          "title": "《明日方舟：終末地》全新版本「穿越甚大蘑境與你相逢」11/25 上線 公開 2.0 版本前瞻內容 - CMoney",
+          "summary": "《明日方舟：終末地》全新版本「穿越甚大蘑境與你相逢」11/25 上線 公開 2.0 版本前瞻內容 CMoney",
+          "confidence": "中",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYUGZ3Ql9CWE9sRnUzdFRPX3NuNTVRd25DNGY5dUhqTzh6VWVhakk5YjgzUzM2Tldvd1R4azJ6MUZyOHF2TEluRjhpZlZXTEhBQm1HYjFFOWw?oc=5"
         },
         {
           "title": "《明日方舟：終末地》11月25日推全新版本！6星幹員「小刻」登場 2.0將開放羅德島探索 - 上報Up Media",
@@ -353,11 +353,11 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQXzdVenRuMjl3RW1QSmdWMjVKdFJGRlhXTDRXTWx2WXFPd29RbGFqUl82cDVCaGNMSkVHTzVUQW42VzhpWG1HQ1BhNkU2c1pYYWZ5YkpiMkZqLTJieDk2UG1rZWhzS0J3ODZGM2F0aklLTkNtbDhZYUhvaUh6LTM1SmhfM3E?oc=5"
         },
         {
-          "title": "《明日方舟：終末地》全新版本11/25開啟 統一布丁合作即將開跑 - 4Gamers",
-          "summary": "《明日方舟：終末地》全新版本11/25開啟 統一布丁合作即將開跑 4Gamers",
+          "title": "Arknights: Endfield sets free ‘Meeting You in the World o’Shrooms’ update for November 25th - Inven Global",
+          "summary": "Arknights: Endfield sets free ‘Meeting You in the World o’Shrooms’ update for November 25th Inven Global",
           "confidence": "中",
-          "date": "2026-11-22",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa1ZDbU1ORVE4RVZrOEFnMHRfSXd0ck9WRUtFS2syZzRTRlVuM0p6WVM4MXczRnM2Z3BIRktTLVlQR0p2UVlHa2dzOE9USlVwMV9WeFAzdlJTNjMxc255OEFieHdDNDZDeGxPRU84eGlWNnNSUDlLc0lKNlVpNG0xcnJZZmVHSG5CektBUjN6cnlCaEdnYUk1TUc0ckE0Q18wblBfR2JxRDYxRWFraFgzTA?oc=5"
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVZUdXJWeUladXU1QUkyY1RpN1RTN0sya0R2NXFtdGF1QTNudGxpb3dOQm9rLVplX05FWE5XUjQ2ek9GMnBoMGhReVZkM2lkZXJVMElROV9XUXZiZ185TW9pQlZkX1doUE9kX1ZCZDZfMjNQNFNFamhZRzZZdEJ0R0ZsbFJIdTk5ajNWc21fb1Yzdng0M3Y5QUVoMlVKdTY0TXRjQ0s2LUVWUlpnVWFZZmJ4VkRSZG9lcmlNSHpBU3cya3YwQ2QzSUNn?oc=5"
         }
       ]
     },
@@ -390,6 +390,13 @@
       ],
       "leaks": [
         {
+          "title": "NTE \"Once Upon a Glitched Call\" Update Launching December 2 - Gamers Heroes",
+          "summary": "NTE \"Once Upon a Glitched Call\" Update Launching December 2 Gamers Heroes",
+          "confidence": "中",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0JnRDk5SE5iOGRfTlRkcWFSRjdMcHJiRERuWDJGb0t2ZVZGRHBkcExlQUVkNlZ5dDBZbEszV3ZEeWpTaE81ZFo1VjlXRVh3eWRYNlJIN2FBNG9hV0R5X0s2MGNVZWh1d2ZOU05JY1RxcGo3TlVseHRfNmFjcGtNbUpueVZlT3p3QUQ3ZTljUmp2SGZmeFlxd29aR0tXYUk3?oc=5"
+        },
+        {
           "title": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 - GNN 新聞網",
           "summary": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 GNN 新聞網",
           "confidence": "中",
@@ -409,13 +416,6 @@
           "confidence": "中",
           "date": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YQmFCREg1d1N0WVB3VE9UUElRLTF1MDl6WTB0eG9uTzFmNGt0S1c2eV80VTBrR3RiRGRkeEQxQkZ5cVhPMXh0SDJVVmRyS3BFRVd3bzhPbVZEUllTcUZNYm9FaF9zRXFGd0VPWG1vU3IxNHJxQUFmNHVFWS0?oc=5"
-        },
-        {
-          "title": "《異環》1.5 版本「致電，空想迷數」開啟全新S 級角色「曳爾沐」登場《NTE: Neverness to Everness》 - GNN 新聞網",
-          "summary": "《異環》1.5 版本「致電，空想迷數」開啟全新S 級角色「曳爾沐」登場《NTE: Neverness to Everness》 GNN 新聞網",
-          "confidence": "中",
-          "date": "2026-11-11",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jY0t3YlBPRFQ0SWl3WldvNmNqdE1GTnRrcmtGZlFYN091VF9VX1ZMQXBVX1FxVGV0WWRud2VnYkMwcFJTdUU3UTZGTEYwRUt6eF9QcTZ4Y0s?oc=5"
         },
         {
           "title": "Version 1.5 [Once Upon a Glitched Call] Patch Notes - NTE",
