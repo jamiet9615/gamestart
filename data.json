@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 14:39:47",
+  "updated_at": "2026-12-07 15:09:18",
   "games": {
     "genshin": {
       "versions": [
@@ -29,6 +29,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "角色技能展示——「冬宮侍影」·達妮卡",
+          "summary": "活動開始:0 結束:0 恪盡職守、悉心照料同伴的宮廷女僕長達妮卡，亦能在危急時刻展露鋒芒，掃清一切障礙。 「奉星執儀」活動祈願將於12月16日7.3版本更新後開放，「冬宮侍影·達妮卡（雷）」的祈願抽取機率將大幅提升！",
+          "confidence": "高",
+          "date": "2026-12-07",
+          "url": "https://www.hoyolab.com/article/47710161"
+        },
         {
           "title": "角色技能展示——「霜冕昭蘇」·安娜絲塔夏",
           "summary": "活動開始:0 結束:0 「我的君主，我那冷峻的女皇啊…」 那些與妳同歷苦寒的人，都在追隨著妳走向長夜的盡頭…黎明，將為妳俯首。 「極夜初曉時」活動祈願將於12月16日7.3版本更新後開放，「霜冕昭蘇·安娜絲塔夏(冰)」的祈願抽取機率將大幅提升！",
@@ -63,13 +70,6 @@
           "confidence": "高",
           "date": "2026-12-04",
           "url": "https://www.hoyolab.com/article/47660807"
-        },
-        {
-          "title": "「長夜」網頁活動限時開啟",
-          "summary": "活動開始:0 結束:0 >>點擊參與活動<< 〓活動時間〓 2026年12月4日至2026年12月15日 23:59（UTC+8） *活動結束後不可領取獎勵，請旅行者及時領取。* 〓參與條件〓 冒險等階≥1級的旅行者即可參與活動 〓活動介紹及獎勵〓 1、活動期間，旅行者完成相應任務可以獲得隨機「長夜剪影」，詳情見頁面 2、消耗「長夜剪影」可點亮對應剪影獲得原石獎勵，點亮所有「長夜剪影」還能獲得更多原石獎勵 *資料統計可能有所延遲，若任務進度未更新，請旅行者重新整理頁面或耐心等待。",
-          "confidence": "高",
-          "date": "2026-12-04",
-          "url": "https://www.hoyolab.com/article/47654973"
         }
       ]
     },
@@ -101,6 +101,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "無名域 | 末日終點，群星作答。",
+          "summary": "活動開始:0 結束:0 「終末」翻覆的沙礫，流經宇宙的裂隙，送來另一片銀河的訊號。 亞空門扉暗面，是末日的終點，亦是呼喚「開拓」的群星世界。 ———————— 12月11日，新的航路，將自彼方顯現。 5.0版本角色預告專欄，將於12月12日與開拓者相見。",
+          "confidence": "高",
+          "date": "2026-12-07",
+          "url": "https://www.hoyolab.com/article/47710157"
+        },
         {
           "title": "遊戲部分異常問題修正說明",
           "summary": "活動開始:0 結束:0 親愛的開拓者： 由於PlayStation®服務異常，導致出現了以下問題，技術人員正在緊急調查與修正中。 遊戲商店顯示異常 「無名勳禮」介面顯示異常 該問題現已修正。 對為您帶來的不便，我們深表歉意，感謝您的理解與配合。",
@@ -135,13 +142,6 @@
           "confidence": "高",
           "date": "2026-11-25",
           "url": "https://www.hoyolab.com/article/47559323"
-        },
-        {
-          "title": "「帕姆展覽館 | 此刻，將群星付之一笑•其一」",
-          "summary": "活動開始:0 結束:0 「今天過後，全銀河都會知道，星穹列車背後，是兩位再度啟程，也再次攜手的神明。」",
-          "confidence": "高",
-          "date": "2026-11-25",
-          "url": "https://www.hoyolab.com/article/47558482"
         }
       ]
     },
@@ -174,6 +174,20 @@
       ],
       "leaks": [
         {
+          "title": "「暢所欲言茶話會！」活動說明",
+          "summary": "活動開始:0 結束:0 【活動時間】 2026/12/09 10:00 - 2027/01/04 03:59（伺服器時間） 【參與條件】 繩網等級≥20級，完成主線第一章·幕間後即可參與。 【活動說明】 • 活動期間，繩匠可以前往片刻閒，與三位挽晝一起邀請羅斯凱利法的各位夥伴，舉行交流談心的茶會，增加對彼此的瞭解。 • 活動包含「目標是茶會主理人！」、「德蕾琪娜的茶會」、「艾爾妲的茶會」、「林德薇恩的茶會」、「挽晝們的茶會」共5個委託事件，完成前一個委託事件並達到指定時間後，即可解鎖下一個事件。 • 完成活動委託，即可獲得活動專屬名片[茶話會主理人]、[菲林]和各類養成材料獎勵",
+          "confidence": "高",
+          "date": "2026-12-07",
+          "url": "https://www.hoyolab.com/article/47710159"
+        },
+        {
+          "title": "《絕區零》 LINE主題 邦布篇",
+          "summary": "活動開始:0 結束:0 親愛的繩匠，原創主題「邦布篇」現已上架LINE STORE，歡迎繩匠使用～ ▼販售頁面 https://line.me/S/shop/theme/detail?id=e8da2e81-3dff-440b-8d24-6b3fe52a2ea6",
+          "confidence": "高",
+          "date": "2026-12-07",
+          "url": "https://www.hoyolab.com/article/47710317"
+        },
+        {
           "title": "Fairy獨家情報｜「帶來太陽的人」",
           "summary": "活動開始:0 結束:0 *本篇內容包含部分劇透，建議繩匠優先完成主線第三季第五章劇情以獲得最佳閱覽體驗。 「我無法為人們驅散所有的黑暗，但至少……我還可以告訴那些身陷黑暗之中的人們……該向何處前行。」",
           "confidence": "高",
@@ -200,20 +214,6 @@
           "confidence": "高",
           "date": "2026-12-04",
           "url": "https://www.hoyolab.com/article/47656022"
-        },
-        {
-          "title": "《絕區零》3.4版本角色頭像",
-          "summary": "活動開始:0 結束:0 感謝繩匠們對3.4版本「長日終盡」的支持！ 挽晝&知更鳥&卡芙卡的頭像現已公開，歡迎繩匠們使用～ ▼下載 https://hoyo.link/JiQZMHAAL",
-          "confidence": "高",
-          "date": "2026-12-04",
-          "url": "https://www.hoyolab.com/article/47655485"
-        },
-        {
-          "title": "3.4版本「迷宮詭域」玩法更新介紹（下篇）",
-          "summary": "活動開始:0 結束:0 繩匠好！ 本篇將帶來的是3.4版本「迷宮詭域」新系統「解算拓金」與限時玩法「迷宮詭域：拍賣大亨」相關的介紹，讓我們一起瞭解一下吧！",
-          "confidence": "高",
-          "date": "2026-12-04",
-          "url": "https://www.hoyolab.com/article/47654971"
         }
       ]
     },
@@ -245,6 +245,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "WuWa 4.0 Banner Leaks: Anna, Lucielle, Reruns & Release Date - GamsGo",
+          "summary": "WuWa 4.0 Banner Leaks: Anna, Lucielle, Reruns & Release Date GamsGo",
+          "confidence": "中",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94aHV0VXl6MGQ5S0otSS13ck5NV0Z6ajQ1Mk1Lc0FxLVdMc3R4WTFnR2w2bXQ4bk4wQjhDYUVQY1Iza0ptZm9DbExPVlplSDN5d3AwRC12dThLd1dLeGJUcmhLbVg?oc=5"
+        },
         {
           "title": "《鳴潮》公開 4.0 版本全新實機展示影片帶來新角色「安娜」、「露希爾」及全新機甲《Wuthering Waves》 - GNN 新聞網",
           "summary": "《鳴潮》公開 4.0 版本全新實機展示影片帶來新角色「安娜」、「露希爾」及全新機甲《Wuthering Waves》 GNN 新聞網",
@@ -279,13 +286,6 @@
           "confidence": "中",
           "date": "2026-11-18",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PbVFBNE03MldpRXM5eFJHcEl3bmJybGNwNzZpWEhLSl9DcE85cGNlUnZQcnpyYTdoMWhJYm1ucWtqQ2J1SnpWRnR3VXhIajdHMGNqMWV4ejB5T3FRME9wNjdjUm5jb3ZZREswa3hyQmZELXpYSmc?oc=5"
-        },
-        {
-          "title": "《鳴潮》公開一系列4.0 版本影片及全新角色立繪預告12 月 22 日開啟年度篇章《Wuthering Waves》 - GNN 新聞網",
-          "summary": "《鳴潮》公開一系列4.0 版本影片及全新角色立繪預告12 月 22 日開啟年度篇章《Wuthering Waves》 GNN 新聞網",
-          "confidence": "中",
-          "date": "2026-11-18",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ea1NNbGZUekY0T2RpdF9pN2oxOWN3ZlpvbjRrSW5kZk51ZlZ5RUFXaFFsdDM5dlhieEFuZGlYeE9rVl9FejM2Y1dnd09zRHpPQVpGak9RcUw?oc=5"
         }
       ]
     },
@@ -390,6 +390,20 @@
       ],
       "leaks": [
         {
+          "title": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer - IGN",
+          "summary": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer IGN",
+          "confidence": "中",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb1RoZ0w0ZkptS0YtdFR6c0hJZk1RVHlwRko5V1J6dEtwd2o1TVhOSUVnWlVzUXJKZFNGNy1vRERwT05pbkJXLVRaeTRsWDV3UnBQeFI4NDBnc0NtQTNvOGtUb3otbFQ3LXkxbVg2THVuUDRJRmQzd3lRRFh5Q3pHSFhQNDFoUVBZNkx3Zy1icVp4UUQ5UUE?oc=5"
+        },
+        {
+          "title": "研報掘金丨國盛證券：維持完美世界“買入”評級，看好異環商業化表現 - TradingView",
+          "summary": "研報掘金丨國盛證券：維持完美世界“買入”評級，看好異環商業化表現 TradingView",
+          "confidence": "中",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2VldFRHhtSUd1RzRnRXZRNzB2a2lTdTZSTDVYTHhGaDFJN3N0XzV3c2FLWTgwbmM5WXlrZDlVQzJkSzNCRExDbENGQ0ZlSVlKZU9KUFlkRWU0dlAzcDJyRWM5UnVNYzUtZlE?oc=5"
+        },
+        {
           "title": "NTE \"Once Upon a Glitched Call\" Update Launching December 2 - Gamers Heroes",
           "summary": "NTE \"Once Upon a Glitched Call\" Update Launching December 2 Gamers Heroes",
           "confidence": "中",
@@ -416,20 +430,6 @@
           "confidence": "中",
           "date": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YQmFCREg1d1N0WVB3VE9UUElRLTF1MDl6WTB0eG9uTzFmNGt0S1c2eV80VTBrR3RiRGRkeEQxQkZ5cVhPMXh0SDJVVmRyS3BFRVd3bzhPbVZEUllTcUZNYm9FaF9zRXFGd0VPWG1vU3IxNHJxQUFmNHVFWS0?oc=5"
-        },
-        {
-          "title": "Version 1.5 [Once Upon a Glitched Call] Patch Notes - NTE",
-          "summary": "Version 1.5 [Once Upon a Glitched Call] Patch Notes NTE",
-          "confidence": "中",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1heVhmWHNCYU5UTUNpY25fQktHMFgzQkREVTF3aUdFUlcyRDhYQ1otRXdKYVQzbXFCTkNsN0F1emUyd1hRaEJwT19GNk1mOUlGQTdvYVlfaW5LUHY2TWFBQXc3cy1SeS1wcTBkdG05Vi1GOTRZZU9XekdPb0hsMUE?oc=5"
-        },
-        {
-          "title": "Everything revealed for Neverness to Everness Version 1.5–Exe, Elyms, vehicles, events - GosuGamers",
-          "summary": "Everything revealed for Neverness to Everness Version 1.5–Exe, Elyms, vehicles, events GosuGamers",
-          "confidence": "中",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOTBhUWNkOEtnYjBzdnRfa2xlLXRYVkN6Z3o3UThCNUsxVmtiX2ZzXzh6Q3VTb2NUY2U1dTN1LUxpSjY3OGQ4eWlCMFdrSUZBY0YzNjBYNTdWM1VnT2N6TU1uaERLNHlXQjBod1BwZFFWa0RsZk9ZRHN3TlAxVlpKbGFNNEZkYkdOcmxFNmp0ZkJCMGI4NWFkRzNpeE0zVlhES1Fob1RCYUMyd0w4Wmk4MEZ6QkVVVGNvMnBUMVpuMzhWRnY4QzVSMDk3ZEFQbGxn?oc=5"
         }
       ]
     },
