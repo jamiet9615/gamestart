@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 18:24:48",
+  "updated_at": "2026-12-09 18:29:22",
   "games": {
     "genshin": {
       "versions": [
@@ -29,6 +29,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "達妮卡角色預告——「冰鋒海」｜原神",
+          "summary": "活動開始:0 結束:0 在跨越了恐懼、渺小與迷茫後，人類在短暫的生命中鑄造根基。 遠望夢想，再踏入風浪之中。",
+          "confidence": "高",
+          "date": "2026-12-09",
+          "url": "https://www.hoyolab.com/article/47733884"
+        },
         {
           "title": "7.3版本「她所眷愛的世界」全新聖遺物說明",
           "summary": "活動開始:0 結束:0 旅行者好！今天將為大家介紹7.3版本中的全新聖遺物套裝，一起來看看吧~",
@@ -63,13 +70,6 @@
           "confidence": "高",
           "date": "2026-12-06",
           "url": "https://www.hoyolab.com/article/47695382"
-        },
-        {
-          "title": "她的「枷鎖」、她的「慈愛」——安娜絲塔夏軼事",
-          "summary": "活動開始:0 結束:0 有人說，女皇的眼眸裡映著至冬每一寸苦寒的大地…她必須做出最正確的決斷，哪怕顯得冷酷，甚至凌厲。 但那些仍願親近她的子民，總能透過這些決斷，看見她未曾言明的溫柔。 或許，「愛」不在於給予者如何言說，而在於被愛著的生靈，是否真切地感受到了那份心意。",
-          "confidence": "高",
-          "date": "2026-12-05",
-          "url": "https://www.hoyolab.com/article/47682678"
         }
       ]
     },
@@ -246,11 +246,18 @@
       ],
       "leaks": [
         {
-          "title": "Wuthering Waves Version 3.8 ‘Lilies in a Dying Dream’ Phase 2 Now Live - Final Weapon",
-          "summary": "Wuthering Waves Version 3.8 ‘Lilies in a Dying Dream’ Phase 2 Now Live Final Weapon",
+          "title": "《鳴潮》3.8 版本第二階段：Yangyang: Xuanling、Suisui 與 Hiyuki 登場 - awnchina.cn",
+          "summary": "《鳴潮》3.8 版本第二階段：Yangyang: Xuanling、Suisui 與 Hiyuki 登場 awnchina.cn",
           "confidence": "中",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmVnbHNXRE1hYTR5cGRCQVFrY2dDUHQ3eUV5aDFrSkFTUW44elpzSDAtRkZBTHNRTXMzUjFWNFdaWUdESE5Da3hKZVMtWFR2NU5WUGp6SGhRa0FoSGpnWGpIM2JDUVRJSC1kVVRJTWpqTFBwZWpYN1ZPWExrVFAxNGFSS2tFOG9HY2tLSWxJX19qOS1CTVI3LWJtN1RmOFM0Q0Z1SWpaWQ?oc=5"
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSWF6T0tHWUVkZUlQMFkxNV84Mnp1M1F5Smc4UzFIZV9HVkJJWnhlTjNVaDRVRlkyelQzbmIxWkc2dl9ObFpRcnFaM3NoUkJLSGpaaHk0RDFIUF8zY3l3ZXNnMnFxZ2lYaFliYndUU3laUy1KZGQyTG0yaTlnQTFXeklmN3VvZXpNY094SElJM3IxU0ZtNGtnanRqZ2JMdnBKblZNelFESzQ1WDVRVU8ydW5TRTFwSHQxWWs5SUtNbllWM3M4NHczUmk4X0FUWjc1RzZfQk5wOXdJUzM5S1RDWWRTSUR1SzN1U0NJSVZYT0xUOGxpeXhUakJ2SFF6aXRSMXROc2h6RFF4bFVUbU5UTTBZMXVKWjd5eHpvMA?oc=5"
+        },
+        {
+          "title": "Wuthering Waves Version 3.8 Phase II brings back Yangyang: Xuanling, Suisui and Hiyuki - Inven Global",
+          "summary": "Wuthering Waves Version 3.8 Phase II brings back Yangyang: Xuanling, Suisui and Hiyuki Inven Global",
+          "confidence": "中",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2hTVC1oaW13OTFrWFdDd1I3VzRKWWJpbllnWVJOT0lDUkk0U09UQUx0MHRUSFRQM2tFRGR6cjZkY2VOb3d2ZlU1aVFTRWgyZ3h3YVNMVnBHYVhZLXJtZ056VkRWczhIMURYajJFMC1BX3JMQ3ZZdTB5cEthXzJLOU5iV0VRd0h2YWdLRVdGTWp1M2NfVW1TdzBGdWxpVmRTSmxHMFRiUzZHSFM2azM4VXY1RVp6T2dzZUVDdVhPNGpPYXA2?oc=5"
         },
         {
           "title": "WuWa 4.0 Banner Leaks: Anna, Lucielle, Reruns & Release Date - GamsGo",
@@ -279,13 +286,6 @@
           "confidence": "中",
           "date": "2026-11-18",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PbVFBNE03MldpRXM5eFJHcEl3bmJybGNwNzZpWEhLSl9DcE85cGNlUnZQcnpyYTdoMWhJYm1ucWtqQ2J1SnpWRnR3VXhIajdHMGNqMWV4ejB5T3FRME9wNjdjUm5jb3ZZREswa3hyQmZELXpYSmc?oc=5"
-        },
-        {
-          "title": "《鳴潮》公開一系列4.0 版本影片及全新角色立繪預告12 月 22 日開啟年度篇章《Wuthering Waves》 - GNN 新聞網",
-          "summary": "《鳴潮》公開一系列4.0 版本影片及全新角色立繪預告12 月 22 日開啟年度篇章《Wuthering Waves》 GNN 新聞網",
-          "confidence": "中",
-          "date": "2026-11-18",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ea1NNbGZUekY0T2RpdF9pN2oxOWN3ZlpvbjRrSW5kZk51ZlZ5RUFXaFFsdDM5dlhieEFuZGlYeE9rVl9FejM2Y1dnd09zRHpPQVpGak9RcUw?oc=5"
         }
       ]
     },
@@ -318,6 +318,20 @@
       ],
       "leaks": [
         {
+          "title": "《明日方舟：終末地》x 電影《流浪地球 3》預告展開合作 將帶來活動玩法、場景與聯動裝飾物品等內容 - GNN 新聞網",
+          "summary": "《明日方舟：終末地》x 電影《流浪地球 3》預告展開合作 將帶來活動玩法、場景與聯動裝飾物品等內容 GNN 新聞網",
+          "confidence": "中",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KMklPNUx3YktvbUZUNTRPcEdfbDNGclBGQWNtcnlNUFJIQWJxV3Y2UWdybmhLNmpvczBxTVlmNGhISy1jYTZHM0MzSm9YQTVwaS14bE9mclI?oc=5"
+        },
+        {
+          "title": "《明日方舟：終末地》x 電影《流浪地球 3》預告展開合作 將帶來活動玩法、場景與聯動裝飾物品等內容",
+          "summary": "由鷹角網路出品的 3D 即時策略 RPG《明日方舟：終末地》於今日（2026 年 12 月 9 日）宣布，預告將與電影《流浪地球 3》展開聯動合作，現已公開宣傳影片「已感知數據接觸……正在建立頻道……」。 官....",
+          "confidence": "中",
+          "date": "2026-12-09",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=316458"
+        },
+        {
           "title": "Arknights: Endfield 1.7 Banners: Kay, Gilberta & Rossi - GamsGo",
           "summary": "Arknights: Endfield 1.7 Banners: Kay, Gilberta & Rossi GamsGo",
           "confidence": "中",
@@ -339,25 +353,11 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQnM0WnZxRXdYS1JfR3RZdjdkTWhVWHN6SEhTNXROc1F1eTJKT25Pd0hNWnJoVWF4My1ZaW13dlAxend3Z0FsYzRsY2lQTjZ6Y3o2c3FTS0Y?oc=5"
         },
         {
-          "title": "《明日方舟：終末地》全新版本「穿越甚大蘑境與你相逢」11/25 上線 公開 2.0 版本前瞻內容 - CMoney",
-          "summary": "《明日方舟：終末地》全新版本「穿越甚大蘑境與你相逢」11/25 上線 公開 2.0 版本前瞻內容 CMoney",
+          "title": "《明日方舟：終末地》11月25日推全新版本！6星幹員「小刻」登場 2.0將開放羅德島探索 - 上報",
+          "summary": "《明日方舟：終末地》11月25日推全新版本！6星幹員「小刻」登場 2.0將開放羅德島探索 上報",
           "confidence": "中",
           "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYUGZ3Ql9CWE9sRnUzdFRPX3NuNTVRd25DNGY5dUhqTzh6VWVhakk5YjgzUzM2Tldvd1R4azJ6MUZyOHF2TEluRjhpZlZXTEhBQm1HYjFFOWw?oc=5"
-        },
-        {
-          "title": "《明日方舟：終末地》把統一布丁變成「甜蜜補給」？官方預告聯名企劃，合作內容即將揭曉 - SouNova 少女星",
-          "summary": "《明日方舟：終末地》把統一布丁變成「甜蜜補給」？官方預告聯名企劃，合作內容即將揭曉 SouNova 少女星",
-          "confidence": "中",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQXzdVenRuMjl3RW1QSmdWMjVKdFJGRlhXTDRXTWx2WXFPd29RbGFqUl82cDVCaGNMSkVHTzVUQW42VzhpWG1HQ1BhNkU2c1pYYWZ5YkpiMkZqLTJieDk2UG1rZWhzS0J3ODZGM2F0aklLTkNtbDhZYUhvaUh6LTM1SmhfM3E?oc=5"
-        },
-        {
-          "title": "Arknights: Endfield sets free ‘Meeting You in the World o’Shrooms’ update for November 25th - Inven Global",
-          "summary": "Arknights: Endfield sets free ‘Meeting You in the World o’Shrooms’ update for November 25th Inven Global",
-          "confidence": "中",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVZUdXJWeUladXU1QUkyY1RpN1RTN0sya0R2NXFtdGF1QTNudGxpb3dOQm9rLVplX05FWE5XUjQ2ek9GMnBoMGhReVZkM2lkZXJVMElROV9XUXZiZ185TW9pQlZkX1doUE9kX1ZCZDZfMjNQNFNFamhZRzZZdEJ0R0ZsbFJIdTk5ajNWc21fb1Yzdng0M3Y5QUVoMlVKdTY0TXRjQ0s2LUVWUlpnVWFZZmJ4VkRSZG9lcmlNSHpBU3cya3YwQ2QzSUNn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LT2lnc3BmTkUwRUJiNDVxVk5HeUtQNWxMU1lSQktmT2J0S19qVzZqYThIZjhyMmVpMjloVUVkTUpGUV9Pa0pTaEN3dXlaY3l3NmdWd1duOEY?oc=5"
         }
       ]
     },
@@ -390,25 +390,25 @@
       ],
       "leaks": [
         {
+          "title": "研報掘金丨國盛證券：維持完美世界“買入”評級，看好異環商業化表現 - TradingView",
+          "summary": "研報掘金丨國盛證券：維持完美世界“買入”評級，看好異環商業化表現 TradingView",
+          "confidence": "中",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TYlJhZnBNbWhPZUtDdDRndXBPbVFXQ2tYZFh3aUU5UGFPWUFqM3BQNmY2QWtIMFNIS3lqQl9ZaUVTWkhwM1Q0VXZsdUR3VUJqRDkyOGJDNGNmdm5zcDlJVVo5UlFWOVNaTXc?oc=5"
+        },
+        {
+          "title": "Neverness to Everness shows Nitsa in action ahead of Version 1.6 - Niche Gamer",
+          "summary": "Neverness to Everness shows Nitsa in action ahead of Version 1.6 Niche Gamer",
+          "confidence": "中",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYXBwek5zSFBKNFl0MUxBWFFYR0ZzcVItLTNSS1BjLUx1NjFscXlGbzhEbFBMbDdQLXp6WVRhQ0VSU3VTVXJlR2pfYWh6OHlFeHhZNzdXWFNOZnFENFVHNU92NEhiWU5kaExybk12Q1hmNzBEaDU4NUs1YWtLOGUxTmo5SU5yX21mb2pDdklfN2lJZw?oc=5"
+        },
+        {
           "title": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer - IGN",
           "summary": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer IGN",
           "confidence": "中",
           "date": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb1RoZ0w0ZkptS0YtdFR6c0hJZk1RVHlwRko5V1J6dEtwd2o1TVhOSUVnWlVzUXJKZFNGNy1vRERwT05pbkJXLVRaeTRsWDV3UnBQeFI4NDBnc0NtQTNvOGtUb3otbFQ3LXkxbVg2THVuUDRJRmQzd3lRRFh5Q3pHSFhQNDFoUVBZNkx3Zy1icVp4UUQ5UUE?oc=5"
-        },
-        {
-          "title": "研報掘金丨國盛證券：維持完美世界“買入”評級，看好異環商業化表現 - TradingView",
-          "summary": "研報掘金丨國盛證券：維持完美世界“買入”評級，看好異環商業化表現 TradingView",
-          "confidence": "中",
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2VldFRHhtSUd1RzRnRXZRNzB2a2lTdTZSTDVYTHhGaDFJN3N0XzV3c2FLWTgwbmM5WXlrZDlVQzJkSzNCRExDbENGQ0ZlSVlKZU9KUFlkRWU0dlAzcDJyRWM5UnVNYzUtZlE?oc=5"
-        },
-        {
-          "title": "NTE \"Once Upon a Glitched Call\" Update Launching December 2 - Gamers Heroes",
-          "summary": "NTE \"Once Upon a Glitched Call\" Update Launching December 2 Gamers Heroes",
-          "confidence": "中",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0JnRDk5SE5iOGRfTlRkcWFSRjdMcHJiRERuWDJGb0t2ZVZGRHBkcExlQUVkNlZ5dDBZbEszV3ZEeWpTaE81ZFo1VjlXRVh3eWRYNlJIN2FBNG9hV0R5X0s2MGNVZWh1d2ZOU05JY1RxcGo3TlVseHRfNmFjcGtNbUpueVZlT3p3QUQ3ZTljUmp2SGZmeFlxd29aR0tXYUk3?oc=5"
         },
         {
           "title": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 - GNN 新聞網",
@@ -425,11 +425,11 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWDVJUEVNUV9IN1pDbnhvek1wd0NSalZIaUpsa05rcGZYendsRFJ1dEhJQndhXzJTTFJvQzIzVF84QXQtRllPb0IyeWVZZllDQS05cjZ2N053NDl3OWtHS0dTWnlvbXh2?oc=5"
         },
         {
-          "title": "Chaos Build Guide - Weapons, Gear, & More - NTE - Mobalytics",
-          "summary": "Chaos Build Guide - Weapons, Gear, & More - NTE Mobalytics",
+          "title": "NTE 1.6 Banner Leaks: Nitsa & Ellie Kits & Release Date - GamsGo",
+          "summary": "NTE 1.6 Banner Leaks: Nitsa & Ellie Kits & Release Date GamsGo",
           "confidence": "中",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YQmFCREg1d1N0WVB3VE9UUElRLTF1MDl6WTB0eG9uTzFmNGt0S1c2eV80VTBrR3RiRGRkeEQxQkZ5cVhPMXh0SDJVVmRyS3BFRVd3bzhPbVZEUllTcUZNYm9FaF9zRXFGd0VPWG1vU3IxNHJxQUFmNHVFWS0?oc=5"
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBseE5FbEFLWmdmWmo2Rkw3N2F3OHdscVk4bWI5Yl9IZVR6ZGg2UmMxU3laYTYya3JibnhnNnA5aG9RblhQQVpNMWlkbTRLOWt6ODR5Zw?oc=5"
         }
       ]
     },
