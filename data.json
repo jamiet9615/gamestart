@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 22:12:13",
+  "updated_at": "2026-12-13 20:30:30",
   "games": {
     "genshin": {
       "versions": [
@@ -318,11 +318,18 @@
       ],
       "leaks": [
         {
-          "title": "《明日方舟：終末地》公開 TGA2026 宣傳影片2.0 全新篇章踏入「白堊洲」、親自登上羅德島戰艦《Arknights: Endfield》 - GNN 新聞網",
-          "summary": "《明日方舟：終末地》公開 TGA2026 宣傳影片2.0 全新篇章踏入「白堊洲」、親自登上羅德島戰艦《Arknights: Endfield》 GNN 新聞網",
+          "title": "Arknights: Endfield 2.0 lets you board Rhodes Island in early 2027 - MonsterVine",
+          "summary": "Arknights: Endfield 2.0 lets you board Rhodes Island in early 2027 MonsterVine",
           "confidence": "中",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81bU9fS1hHSXhqbVdreHFZSlg0UGtMbm44Z1pUeURDY1ExTzNNWWpBMUV1UDQyRmJzdVoxWTNtOUV4WFAzc2lsVEJPNTRGUl9Fa3RMM3V4WWs?oc=5"
+          "date": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vWXJSLUlTektmeWhRZ1VuOS1JeWtRaEprWmpFT0pXZlg0QVMtdHBzTUR2MFZmYkFHS2hBZS01V3pQMmUxMEpWWnhoWHhNWXYzQVJJVjlEUnlTc2xjODhqVGxzYkFWa0NZTmxaWXNCbUxyVjRJQWR4UQ?oc=5"
+        },
+        {
+          "title": "《明日方舟：終末地》2.0新預告公開 華法琳變成擅長治療（物理）的羅德島主人 - 4Gamers",
+          "summary": "《明日方舟：終末地》2.0新預告公開 華法琳變成擅長治療（物理）的羅德島主人 4Gamers",
+          "confidence": "中",
+          "date": "2026-12-12",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNm5nWk90NTIycVNIbG54dUh0YVFnbWJySVpQd0FRVXFRWk05aHNHM3dkTU1jSWhLS1hFR0lRX0ItVmtPZmNUc1V0RktYQWR2ZzFEWGRWRkIzc3hLR01SWGQ4RmtUSTJuZFFtR1ZmQjRWLTZRaXBvWC1zZHgxMm8yLTZwTHR4N01mc0k0STVoUDFCVHJrZmdTVG5yYjhOUXpTd0E?oc=5"
         },
         {
           "title": "《明日方舟：終末地》TGA 遊戲大獎最新宣傳影片公開：羅德島相關畫面與情報正式揭曉登場 - games.gg",
@@ -330,6 +337,13 @@
           "confidence": "中",
           "date": "2026-12-11",
           "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZ0ZVUzIyYVVjSlhkYm9ZNWFlanFPSTEwX3JtbTFhV2toN1hWZi1uQTZSTUlLSE1RVmJQeTBSOHF1cUM4cjFmaWRpa0xDNzB6R2dCNTZlV2FObFRpYUlTR2J1dXM1RUZGTVRQdFNsUHBiZGJkUnN5Mk80Z1BnSUVMRXpCQ1h4SVp2VkVkcFJlYkk3YlBOMWZyMEpYTnFtajA2Z0N2Z19MdU82NUQ5UTB2TXQzR3Bfa0JGLUZOSWRFQldZZFUyMjJpSHU2SG5ZZXhTeEJzRWRuX21pdHdZbXNiaE8zSk5yZUdBY0ZLVHE5a2FwaVg5a0hIbzRWNFg5NXpHOFdoYzJIQWJnNmRwN3pvVlM0M1VFajVJV19JM3Zsc1dURUZUNzZOMFk5QUo0Qm8?oc=5"
+        },
+        {
+          "title": "《明日方舟：終末地》公開 TGA2026 宣傳影片2.0 全新篇章踏入「白堊洲」、親自登上羅德島戰艦《Arknights: Endfield》 - GNN 新聞網",
+          "summary": "《明日方舟：終末地》公開 TGA2026 宣傳影片2.0 全新篇章踏入「白堊洲」、親自登上羅德島戰艦《Arknights: Endfield》 GNN 新聞網",
+          "confidence": "中",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81bU9fS1hHSXhqbVdreHFZSlg0UGtMbm44Z1pUeURDY1ExTzNNWWpBMUV1UDQyRmJzdVoxWTNtOUV4WFAzc2lsVEJPNTRGUl9Fa3RMM3V4WWs?oc=5"
         },
         {
           "title": "Arknights: Endfield Teases Version 2.0 Update - RPGamer",
@@ -344,20 +358,6 @@
           "confidence": "中",
           "date": "2026-12-11",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUh3d2xXN0VFYjJDa1RyY1BieURlVm02NElEemJPVGFqa0c4TGNKRjZ3dUQ0R3EwekFkaU9EM0dWZkRLSzh3Q3lUX2pzblVTc0JETGQ3bTN5Mzc4YmJYNTRqeXk0ZWFpbWR1dE5oYkVjYm9nV3dFWGo0amY1dm9XUG0wOA?oc=5"
-        },
-        {
-          "title": "Arknights: Endfield Teases Rhodes Island Return for Version 2.0 - Final Weapon",
-          "summary": "Arknights: Endfield Teases Rhodes Island Return for Version 2.0 Final Weapon",
-          "confidence": "中",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXRSNFZHRHZ1MmNmbHkwUlRtcG1WeWVmZkJWUnRnVzc3SG1WMUZHcnJ0Y0MtdEp1aGY3SkZqTEVndkV3aU81b3pQMWtFOXpqX3A2N1IxQ1ZJNWlZQl8tTGExNWh5RTdOaWNLdUxxMGxudnpaLTF4WmxlSjhEUUpob1FvX0RzTUVueDVLT0RoQnE5cHpJems3VGFiMG9uQzA?oc=5"
-        },
-        {
-          "title": "《明日方舟：終末地》x 電影《流浪地球 3》預告展開合作 將帶來活動玩法、場景與聯動裝飾物品等內容 - GNN 新聞網",
-          "summary": "《明日方舟：終末地》x 電影《流浪地球 3》預告展開合作 將帶來活動玩法、場景與聯動裝飾物品等內容 GNN 新聞網",
-          "confidence": "中",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KMklPNUx3YktvbUZUNTRPcEdfbDNGclBGQWNtcnlNUFJIQWJxV3Y2UWdybmhLNmpvczBxTVlmNGhISy1jYTZHM0MzSm9YQTVwaS14bE9mclI?oc=5"
         }
       ]
     },
@@ -390,18 +390,11 @@
       ],
       "leaks": [
         {
-          "title": "NTE codes December 2026 - Eurogamer.net",
-          "summary": "NTE codes December 2026 Eurogamer.net",
+          "title": "NTE 1.6 Banner Leaks: Nitsa & Ellie Kits & Release Date - GamsGo",
+          "summary": "NTE 1.6 Banner Leaks: Nitsa & Ellie Kits & Release Date GamsGo",
           "confidence": "中",
           "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWDVJUEVNUV9IN1pDbnhvek1wd0NSalZIaUpsa05rcGZYendsRFJ1dEhJQndhXzJTTFJvQzIzVF84QXQtRllPb0IyeWVZZllDQS05cjZ2N053NDl3OWtHS0dTWnlvbXh2?oc=5"
-        },
-        {
-          "title": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates - Pocket Gamer",
-          "summary": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates Pocket Gamer",
-          "confidence": "中",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbk5sVkNZYUk1Q3c3TmhiWVJxUWhJc2Z3Q25TRUxlRjJId2JhLWVUemN6NVRmOWNZREhwSDR4d2RPbHRTSmdzVk44Rmp6bHV1M0hYTVBqUldERzZZM3otU1JQWHBKZ2M0MFZ2dFQ3Ni1YNzZ3ZmZRNQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBseE5FbEFLWmdmWmo2Rkw3N2F3OHdscVk4bWI5Yl9IZVR6ZGg2UmMxU3laYTYya3JibnhnNnA5aG9RblhQQVpNMWlkbTRLOWt6ODR5Zw?oc=5"
         },
         {
           "title": "研報掘金丨國盛證券：維持完美世界“買入”評級，看好異環商業化表現 - TradingView",
@@ -411,25 +404,25 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TYlJhZnBNbWhPZUtDdDRndXBPbVFXQ2tYZFh3aUU5UGFPWUFqM3BQNmY2QWtIMFNIS3lqQl9ZaUVTWkhwM1Q0VXZsdUR3VUJqRDkyOGJDNGNmdm5zcDlJVVo5UlFWOVNaTXc?oc=5"
         },
         {
-          "title": "All current and future banners in Neverness to Everness - Dot Esports",
-          "summary": "All current and future banners in Neverness to Everness Dot Esports",
+          "title": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 - GNN 新聞網",
+          "summary": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 GNN 新聞網",
           "confidence": "中",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzdkV0EyQkNiMTliTk1XdURNTV9lZWlFZG14N0FBX01hbjRqQWdMNTd5eUI3R1ViMVlPNlBZMG1INGhNSXlpeG5Mc0NxWktoc1dYSUdBbFQwdHJtdXJOUmRQZHhGRVdFQlltSGdTaVhXQ2F3YjhQWHlNVl9UeVNxcDRyRkpZN3ZhMS1zdHc2SFpVbFVfNFZoYW55bWJQcW50WkhJ?oc=5"
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZRkM1dzNhcXdrQkdhRmVEWDZ3UXl6cEVQWFRyY0JOSEg5RExWWEgxWjZJUGxnZkRSUDd4Z2lIZ3FjV2ZMVjduM251dHZHaGtOWlh0R3l5S1Y?oc=5"
         },
         {
-          "title": "NTE 1.6 Banner Leaks: Nitsa & Ellie Kits & Release Date - GamsGo",
-          "summary": "NTE 1.6 Banner Leaks: Nitsa & Ellie Kits & Release Date GamsGo",
+          "title": "Chaos Build Guide - Weapons, Gear, & More - NTE - Mobalytics",
+          "summary": "Chaos Build Guide - Weapons, Gear, & More - NTE Mobalytics",
           "confidence": "中",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBseE5FbEFLWmdmWmo2Rkw3N2F3OHdscVk4bWI5Yl9IZVR6ZGg2UmMxU3laYTYya3JibnhnNnA5aG9RblhQQVpNMWlkbTRLOWt6ODR5Zw?oc=5"
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YQmFCREg1d1N0WVB3VE9UUElRLTF1MDl6WTB0eG9uTzFmNGt0S1c2eV80VTBrR3RiRGRkeEQxQkZ5cVhPMXh0SDJVVmRyS3BFRVd3bzhPbVZEUllTcUZNYm9FaF9zRXFGd0VPWG1vU3IxNHJxQUFmNHVFWS0?oc=5"
         },
         {
-          "title": "NTE 1.6 banners (Neverness to Everness) - Sportskeeda",
-          "summary": "NTE 1.6 banners (Neverness to Everness) Sportskeeda",
+          "title": "Version 1.5 [Once Upon a Glitched Call] Patch Notes - NTE",
+          "summary": "Version 1.5 [Once Upon a Glitched Call] Patch Notes NTE",
           "confidence": "中",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GV1FVaW1KRGloMWROcUkzVzJYMVpQRVVpTGJDSHNycUF6R01tSXZmV1hlOTdNUENBUHZQZmk3OGZDaTUtS0FJN3ktT3dLMjJ0X0xfQlVLbm1YdG5CaUhrdUpKV0pGTlR3X0hfVjM1ZU5HVjI0OWhYQ1pGNVdYdw?oc=5"
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1heVhmWHNCYU5UTUNpY25fQktHMFgzQkREVTF3aUdFUlcyRDhYQ1otRXdKYVQzbXFCTkNsN0F1emUyd1hRaEJwT19GNk1mOUlGQTdvYVlfaW5LUHY2TWFBQXc3cy1SeS1wcTBkdG05Vi1GOTRZZU9XekdPb0hsMUE?oc=5"
         }
       ]
     },
