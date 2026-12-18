@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:13:29",
+  "updated_at": "2026-12-18 12:40:15",
   "games": {
     "genshin": {
       "versions": [
@@ -38,7 +38,7 @@
         },
         {
           "title": "V7.3遊戲更新修復與優化說明",
-          "summary": "活動開始:0 結束:0 親愛的旅行者： 為了給旅行者帶來更好的遊戲體驗，開發團隊會根據各位旅行者的意見回饋，對遊戲不斷地進行最佳化調整，修復已發現的各類問題。 〓已知問題〓 7.3版本更新後，部分 vivo 品牌的裝置在啟動遊戲時，會出現異常黑邊。遇到相關問題的旅行者，請至遊戲內從螢幕畫面左側向內滑動，打開遊戲側邊欄，並於「遊戲魔盒」-「遊戲工具」-「遊戲超解析度」中選擇「原始畫質」，即可暫時解決問題（遊戲側邊欄可以至行動裝置系統的「設定」中開啟「遊戲魔盒」後，打開「側滑開啟」選項即可）。",
+          "summary": "活動開始:0 結束:0 親愛的旅行者： 為了給旅行者帶來更好的遊戲體驗，開發團隊會根據各位旅行者的意見回饋，對遊戲不斷地進行最佳化調整，修復已發現的各類問題。 〓已知問題〓 1.7.3版本更新後，部分 vivo 品牌的裝置在啟動遊戲時，會出現異常黑邊。遇到相關問題的旅行者，請至遊戲內從螢幕畫面左側向內滑動，打開遊戲側邊欄，並於「遊戲魔盒」-「遊戲工具」-「遊戲超解析度」中選擇「原始畫質」，即可暫時解決問題（遊戲側邊欄可以至行動裝置系統的「設定」中開啟「遊戲魔盒」後，打開「側滑開啟」選項即可）。",
           "confidence": "高",
           "date": "2026-12-16",
           "url": "https://www.hoyolab.com/article/47820217"
@@ -246,6 +246,13 @@
       ],
       "leaks": [
         {
+          "title": "Preview: Wuthering Waves Version 4.0 looks to be the perfect time to jump into Kuro Games’ hit ARPG - Pocket Gamer",
+          "summary": "Preview: Wuthering Waves Version 4.0 looks to be the perfect time to jump into Kuro Games’ hit ARPG Pocket Gamer",
+          "confidence": "中",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUFItSXlURWlqVmJDYnBmWVpnNEhPSFRSTXBCYmN2QlFGcEEtdVhqdWY0WHNiVEN3Sk9iMW92YUtDN1FURmdwRzVCdTRpS1hHMmI0T0lGTlAtTlVHTW9DY1p2QkVGelA5bEZNME13d3JoZw?oc=5"
+        },
+        {
           "title": "《鳴潮》4.0 版本「歸於暮鄉的舊痂」12/22 上線年度篇章《永明的燼焰》正式揭幕《Wuthering Waves》 - GNN 新聞網",
           "summary": "《鳴潮》4.0 版本「歸於暮鄉的舊痂」12/22 上線年度篇章《永明的燼焰》正式揭幕《Wuthering Waves》 GNN 新聞網",
           "confidence": "中",
@@ -253,8 +260,8 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTVh4ZmJzX0pVZ2tGbG9zNmFVV0tDR3dYbThqbzQ3NTR0WUhqZlJkWVlUUTdYMExHZnFEWUZQZzZTS2loa25Td3V4M1hmNVRuV1k3SWYzYVk?oc=5"
         },
         {
-          "title": "《鳴潮》4.0版12/22上線！新角色安娜、露希爾登場！ - JUKSY 街星",
-          "summary": "《鳴潮》4.0版12/22上線！新角色安娜、露希爾登場！ JUKSY 街星",
+          "title": "《鳴潮》4.0 版本12/22上線！新聯邦開放、安娜與露希爾登場，隧鎧能飛能潛！ - JUKSY 街星",
+          "summary": "《鳴潮》4.0 版本12/22上線！新聯邦開放、安娜與露希爾登場，隧鎧能飛能潛！ JUKSY 街星",
           "confidence": "中",
           "date": "2026-12-14",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jeVRuSmZFX1pvdjhTamJ2Nl9vcnVYSVZXSHpQc1NELWZXdjg2a1R0dE9Ib0F4WU5adG52U0s4dHBfRmlaSm1xQVBtbUw?oc=5"
@@ -265,13 +272,6 @@
           "confidence": "中",
           "date": "2026-12-14",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04YzA1WWF1ZEFVMlc2MnlaaEtpX0ZLMW1abGpwMlpZS1lUd3FuMWFYa1RXRzlwR3RxY3E0Q1BrYzV3Uzk4NDRaYnBrTVdLV0N1TGVKVVVUaS0?oc=5"
-        },
-        {
-          "title": "《鳴潮》4.0 版本更新確定將於12 月 22 日正式上線推出，遊戲的下一個全新篇章內容也將在當天同步開啟 - games.gg",
-          "summary": "《鳴潮》4.0 版本更新確定將於12 月 22 日正式上線推出，遊戲的下一個全新篇章內容也將在當天同步開啟 games.gg",
-          "confidence": "中",
-          "date": "2026-12-13",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeWJ3clhEaVlIaVA5NXRqT1N6dDNjNmNMNG9GV2gyLXhVbzJ2TjBJR0FHUWFDbENKQkhOYTJaSE1vZU5kYkhYX29OT21YUWhhRTViTVZ6bmxYQ2ZXcFpoaHFsMElOS3dXY0c0LU9LdzVzWVJmRzR2U0t0S0RnendpeUJqSWUxTkc2Z1c4NUVVeVpWUUFISDJFeTBwU0pBQ0RieVJPNTVyVXhjQVEzMWVkZzUwdzN0ZWFvTU0wNVhjbnNscGpGYWt4Z3NiNXdRMWZ2eGdLQnVhcUk2S2pEcTZuVHNxaDJVZGhaVjh0SnBDUVFodnpMNmIyek5YTlRWdFBUYXp3RDJrcjM?oc=5"
         },
         {
           "title": "Wuthering Waves Version 4.0 Reveals New Region, Resonators, & Cyberpunk: Edgerunners Return - Simulation Daily",
@@ -318,6 +318,13 @@
       ],
       "leaks": [
         {
+          "title": "《明日方舟：終末地》聯動統一布丁 12 月 23 日開跑 台北台中高雄辦快閃活動 - Ludens Media",
+          "summary": "《明日方舟：終末地》聯動統一布丁 12 月 23 日開跑 台北台中高雄辦快閃活動 Ludens Media",
+          "confidence": "中",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrVFRON0ZRSHZWTzBxTDYyQWoxWnJuajBxQi1TQUtEcDRKY2FyZkJmbmc2LWg2d1dEbzh2dXZCejJya0Rrc0tVMGV3dVEtM1hGNjJXX1VSdTlnVHNNNmlWcXhzU0xhbU5EOXpCLWlvQjUwWXp3RldDYWgzVTlIdzQ?oc=5"
+        },
+        {
           "title": "《明日方舟：終末地》攜手「統一布丁」展開跨界合作「布入終末地」甜蜜補給正式登場《Arknights: Endfield》 - GNN 新聞網",
           "summary": "《明日方舟：終末地》攜手「統一布丁」展開跨界合作「布入終末地」甜蜜補給正式登場《Arknights: Endfield》 GNN 新聞網",
           "confidence": "中",
@@ -351,13 +358,6 @@
           "confidence": "中",
           "date": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aWGgyXzc5Nm05NmFOdzBFQVRpNzluREhIVlRCSG1VVngwbmg4YmVLVWZJNXVhdC10WThPVzVWYzlDZWlxYWpucnpwWU5GNF9GZzRMOXdqTHhUX29sQTVOekVxVkJVOEE2QlE?oc=5"
-        },
-        {
-          "title": "Arknights: Endfield Gets a Free Mushroom Update and a First Look at Version 2.0 - MonsterVine",
-          "summary": "Arknights: Endfield Gets a Free Mushroom Update and a First Look at Version 2.0 MonsterVine",
-          "confidence": "中",
-          "date": "2026-11-28",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkVrazFuYVdVS2dzYk1RM0VEX1VKN1duRXg1UE90QnYwa011bEh6ZzcxeTlWWGhiXzJiMUxONnVhNmF6MGVjeEhhOTBqdzU0RzRmMUpNTV9TMG9QR1N6UmlYc01EQ3hEdkV6VERNRlFNRUdKRGlxWm5yZFZkYXcyRjFZZzg?oc=5"
         }
       ]
     },
@@ -390,11 +390,18 @@
       ],
       "leaks": [
         {
-          "title": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates - Pocket Gamer",
-          "summary": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates Pocket Gamer",
+          "title": "NTE 1.5 Leaks: Elyms & Exe Banners, Kits & Release Date - GamsGo",
+          "summary": "NTE 1.5 Leaks: Elyms & Exe Banners, Kits & Release Date GamsGo",
           "confidence": "中",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbk5sVkNZYUk1Q3c3TmhiWVJxUWhJc2Z3Q25TRUxlRjJId2JhLWVUemN6NVRmOWNZREhwSDR4d2RPbHRTSmdzVk44Rmp6bHV1M0hYTVBqUldERzZZM3otU1JQWHBKZ2M0MFZ2dFQ3Ni1YNzZ3ZmZRNQ?oc=5"
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RTjBpYlZsZ3c4eHJiWXMyTXNsRFRrX09uUnFWN2JPX1VvY1JPc3NadXhWNFp4QU9HelZiZ3R3WEFxY25yYkotREZPakxncjl5eG9kYQ?oc=5"
+        },
+        {
+          "title": "All current and future banners in Neverness to Everness - Dot Esports",
+          "summary": "All current and future banners in Neverness to Everness Dot Esports",
+          "confidence": "中",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzdkV0EyQkNiMTliTk1XdURNTV9lZWlFZG14N0FBX01hbjRqQWdMNTd5eUI3R1ViMVlPNlBZMG1INGhNSXlpeG5Mc0NxWktoc1dYSUdBbFQwdHJtdXJOUmRQZHhGRVdFQlltSGdTaVhXQ2F3YjhQWHlNVl9UeVNxcDRyRkpZN3ZhMS1zdHc2SFpVbFVfNFZoYW55bWJQcW50WkhJ?oc=5"
         },
         {
           "title": "NTE 1.6 banners (Neverness to Everness) - Sportskeeda",
@@ -404,11 +411,18 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GV1FVaW1KRGloMWROcUkzVzJYMVpQRVVpTGJDSHNycUF6R01tSXZmV1hlOTdNUENBUHZQZmk3OGZDaTUtS0FJN3ktT3dLMjJ0X0xfQlVLbm1YdG5CaUhrdUpKV0pGTlR3X0hfVjM1ZU5HVjI0OWhYQ1pGNVdYdw?oc=5"
         },
         {
-          "title": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer - IGN Africa",
-          "summary": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer IGN Africa",
+          "title": "NTE Banners: All Next and Current Neverness to Everness Characters (December 2026) - Beebom",
+          "summary": "NTE Banners: All Next and Current Neverness to Everness Characters (December 2026) Beebom",
           "confidence": "中",
           "date": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMEl3T2xPSzNLV2pxQm4yMXIyTjVHR0NERm1lYm5JZFNGc2RlNlJoU082S0JENUNLWjNfR2ZuN0FHZ2RkZUR5NkZEd2JaUVdKVFhFc1FubXlpY3RRUDNTVEd3VXdvVzJ4SGN1a1Q4OUl5eFRHbFJJTll1TUg4Y3ltbmlsOGNxLWswZ1l5SGtqNDZuQ2Z6OUxEN0QyME0zOFVJNWh5TUxQenhpVlJtTDJhdHJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91QjlCVllVM1FKb1VxZFhVUjlmcmJvd2huUjJjQnNYREV0emtBSHlUUVNHM2hlbldqZlNVSTQyekluLWMzUXfSAUtBVV95cUxQZjZZVm9hUWt3Ym5nTlZNOTB0aHRUYkFHYzBISHlkZDdDOHYzZE1GcHBWZjhKYTBWQlFETFNnS2pCMGg5Y3Z1LV9TZGM?oc=5"
+        },
+        {
+          "title": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer - IGN India",
+          "summary": "NTE: Neverness to Everness - Official Nitsa Combat Gameplay Trailer IGN India",
+          "confidence": "中",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckExYWNwVWIzV3B0emNTeWdFdXVpUFNNc2lsSExjcGlleUViRVZ1azJCeEZLOWQ4eVVaZUlCLWkxTmZNaVdxV1lOeTFORWpwdUZmYjM4OTVzelVsMHF6bzJRWmNGdUNSWGY0dEQyc1Jvd2lMYl9wUnBsTjhEQThMUkl5R3hwM1l4ZkpoNXowcmlWcU9rN2xGUmVMMkotb3MzZG9EcVVCcHd1Mjl4NUp5bWpR?oc=5"
         },
         {
           "title": "NTE \"Once Upon a Glitched Call\" Update Launching December 2 - Gamers Heroes",
@@ -416,20 +430,6 @@
           "confidence": "中",
           "date": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0JnRDk5SE5iOGRfTlRkcWFSRjdMcHJiRERuWDJGb0t2ZVZGRHBkcExlQUVkNlZ5dDBZbEszV3ZEeWpTaE81ZFo1VjlXRVh3eWRYNlJIN2FBNG9hV0R5X0s2MGNVZWh1d2ZOU05JY1RxcGo3TlVseHRfNmFjcGtNbUpueVZlT3p3QUQ3ZTljUmp2SGZmeFlxd29aR0tXYUk3?oc=5"
-        },
-        {
-          "title": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 - GNN 新聞網",
-          "summary": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 GNN 新聞網",
-          "confidence": "中",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZRkM1dzNhcXdrQkdhRmVEWDZ3UXl6cEVQWFRyY0JOSEg5RExWWEgxWjZJUGxnZkRSUDd4Z2lIZ3FjV2ZMVjduM251dHZHaGtOWlh0R3l5S1Y?oc=5"
-        },
-        {
-          "title": "Version 1.5 [Once Upon a Glitched Call] Patch Notes - NTE",
-          "summary": "Version 1.5 [Once Upon a Glitched Call] Patch Notes NTE",
-          "confidence": "中",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1heVhmWHNCYU5UTUNpY25fQktHMFgzQkREVTF3aUdFUlcyRDhYQ1otRXdKYVQzbXFCTkNsN0F1emUyd1hRaEJwT19GNk1mOUlGQTdvYVlfaW5LUHY2TWFBQXc3cy1SeS1wcTBkdG05Vi1GOTRZZU9XekdPb0hsMUE?oc=5"
         }
       ]
     },
