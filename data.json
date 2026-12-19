@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 12:40:15",
+  "updated_at": "2026-12-19 12:32:47",
   "games": {
     "genshin": {
       "versions": [
@@ -29,6 +29,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "7.3版本奇才專欄徵集活動開啟，分享關卡見解贏得獎勵",
+          "summary": "活動開始:0 結束:0 你好，旅行者！ 7.3版本現已上線，分享關卡見解可以贏得原石和綺刻之楔哦！ 「活動時間」 2026年12月18日 - 1月26日 23:59 （UTC+8） 開獎時間：2月14日後在本活動貼文內更新獲獎名單 「參與方式」 1.點擊「發布按鈕」，選擇「奇才專欄」，新增關聯的「你想分享/解析的奇域」（注意：不同伺服器的關卡GUID不一樣哦~）。 2.上傳圖文、影片等，並附加「#千星趣遊」標籤。 ps：若作品涉及多個奇域，須新增全部奇域；未新增奇域和話題，將無法進入評審流程哦。",
+          "confidence": "高",
+          "date": "2026-12-18",
+          "url": "https://www.hoyolab.com/article/47857299"
+        },
         {
           "title": "《原神》7.3版本Discord Quest",
           "summary": "活動開始:0 結束:0 親愛的旅行者： 《原神》7.3版本「她所眷愛的世界」已經開啟，Discord Quest活動也已火熱上線，參與活動完成遊玩任務，即有機會贏得原石等限時獎勵！ 活動時間： 2026年12月16日12:00 - 12月30日23:59（UTC+8） 獎勵內容： 原石x20 / 摩拉x20,000 / 精鍛用魔礦x5 / 大英雄的經驗x3 獎勵領取時間：2026/12/16 12:00 - 2027/1/26 23:59（UTC+8） *注意：獎勵限量90萬份，以完成任務後領取禮包碼時間為準，先搶先贏。 參與方式",
@@ -63,13 +70,6 @@
           "confidence": "高",
           "date": "2026-12-16",
           "url": "https://www.hoyolab.com/article/47808675"
-        },
-        {
-          "title": "【原石獎勵】參與安娜絲塔夏、達妮卡主題討論，贏原石",
-          "summary": "活動開始:0 結束:0 Olah~旅行者好！ 參與角色討論必得頭像框獎勵，還有機會贏得原石哦~ 安娜絲塔夏主題討論 「至冬有種名叫『霜仙花』的植物。無論風雪多麼凜冽殘酷，它都會如期綻放。薇秋什卡告訴我，它的花語是『堅忍』和『永不消逝的希望』——這的確是精妙的形容。要知道，霜雪覆蓋過的地方，來年開春時，草木往往更繁茂。」 旅行者有什麼喜歡的花語嗎？不妨與女皇陛下分享一下吧~ 達妮卡主題討論 我喜歡每一道被認真對待，能把食材原味發揮到極致的菜。把好好的食材做得難吃，本身就是堪比罪惡的資源浪費。這也是為什麼《別捷尼茨卡婭宮廷家政管理手冊》裡收錄了大量食譜，每一道菜我都不會敷衍。 旅行",
-          "confidence": "高",
-          "date": "2026-12-16",
-          "url": "https://www.hoyolab.com/article/47808674"
         }
       ]
     },
@@ -102,6 +102,20 @@
       ],
       "leaks": [
         {
+          "title": "二相樂園「美」之累積（99/100）",
+          "summary": "活動開始:0 結束:0 二相樂園中並不缺少美， 今天也要做發現「美」的眼睛！ ——一個堅持每日累積審美的塵靈 今日審美累積開啟！",
+          "confidence": "高",
+          "date": "2026-12-19",
+          "url": "https://www.hoyolab.com/article/47867689"
+        },
+        {
+          "title": "「來自膠捲的旅客」4.8版本速覽",
+          "summary": "活動開始:0 結束:0 開拓者好呀！一起來看看4.8版本即將開啟的新活動吧！",
+          "confidence": "高",
+          "date": "2026-12-19",
+          "url": "https://www.hoyolab.com/article/47867192"
+        },
+        {
           "title": "《崩壞：星穹鐵道》走近星穹——「耀嘉音：是嘉音，也是佳音」",
           "summary": "活動開始:0 結束:0 據說神明在創造銀河的最後一天說：「要佳音！」於是，耀嘉音就誕生了。 ※戰鬥展示具體數值僅供參考，請開拓者以上線版本為準。 中文CV： 嘰米——刘北辰 知更鳥——钱琛",
           "confidence": "高",
@@ -128,20 +142,6 @@
           "confidence": "高",
           "date": "2026-12-16",
           "url": "https://www.hoyolab.com/article/47809826"
-        },
-        {
-          "title": "「找到我，和我身後的……」",
-          "summary": "活動開始:0 結束:0 就讓「終末」，借給你半分鐘的視界吧。",
-          "confidence": "高",
-          "date": "2026-12-15",
-          "url": "https://www.hoyolab.com/article/47798917"
-        },
-        {
-          "title": "開發者電台 | 免費兌換自選角色、玩法更新預告",
-          "summary": "活動開始:0 結束:0 新的一期開發者電台來啦～快來看看都有哪些新情報！",
-          "confidence": "高",
-          "date": "2026-12-14",
-          "url": "https://www.hoyolab.com/article/47788144"
         }
       ]
     },
@@ -173,6 +173,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "《絕區零》耀嘉音EP｜十萬次心跳",
+          "summary": "活動開始:0 結束:0 十萬次心跳的聲音替我銘記 摯愛你 十萬次刻意去迴避 為何一轉眼又再別離 ▼YouTube",
+          "confidence": "高",
+          "date": "2026-12-19",
+          "url": "https://www.hoyolab.com/article/47867688"
+        },
         {
           "title": "本次《絕區零》台北西門地下市快閃活動已圓滿結束！",
           "summary": "活動開始:0 結束:0 本次《絕區零》台北西門地下市快閃活動已圓滿結束！我們為各位繩匠帶來了活動現場的精彩照片～ 再次衷心感謝各位繩匠對本次活動的支持！期待我們的下一次相見❤ ▼活動詳細資訊回顧 https://www.hoyolab.com/article/47656022",
@@ -207,13 +214,6 @@
           "confidence": "高",
           "date": "2026-12-09",
           "url": "https://www.hoyolab.com/article/47737146"
-        },
-        {
-          "title": "決戰時刻｜晝火不熄",
-          "summary": "活動開始:0 結束:0 你也一樣 認為只有自己才是對的 但你那空洞虛假的太陽—— 還不配—— 在羅斯凱利法的黎明升起！ ▼YouTube",
-          "confidence": "高",
-          "date": "2026-12-08",
-          "url": "https://www.hoyolab.com/article/47722952"
         }
       ]
     },
@@ -246,6 +246,20 @@
       ],
       "leaks": [
         {
+          "title": "Wuthering Waves Version 4.0 “Embers of the Everbright” gets an official trailer ahead of its December 22 launch - Howl.link",
+          "summary": "Wuthering Waves Version 4.0 “Embers of the Everbright” gets an official trailer ahead of its December 22 launch Howl.link",
+          "confidence": "中",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZaF9SajRuY2pYa082ejYyVDVMbHBSczdweW5DT05XTWlsUXFjaWNVSUVPN0w1WWRXTmxR?oc=5"
+        },
+        {
+          "title": "《鳴潮》4.0懶人包：12/22幾點更新？安娜、露希爾卡池時間、新聯邦解鎖方式一次看 - Yahoo新聞",
+          "summary": "《鳴潮》4.0懶人包：12/22幾點更新？安娜、露希爾卡池時間、新聯邦解鎖方式一次看 Yahoo新聞",
+          "confidence": "中",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPd1N1MElleFpkNWVUQU1MRzdoZTJQbWJOV0MxbVVvaFdaVTRHMVVoQ2Q5QVNfdHkySEhHczVsMGM1QXZLaFgwb3dibzRwc04yX25tSnZObDVNLUZiTVBqckplSGxzaVYxdGVxNDdGUjBPcGNmSFk1Y25wSTRhdEF5MldsRktGaUctX2c2cHIza2pLX0dmR0l1NmFsSEZxUmFRNmU5TmQtZU1tb0RJVmJQeWRqWW1EWGFHc29ZZ2d2YklEMWIxa1ZpWW5SVW9QclA5cllCSUJiTVY1T2RQTV9CRDVSVXZpc2NlZzlBdjhTc2ZPLU9Ld01GclVXUklOSHBVbVd5RFpaVjRGSnVTcnluUG5oQVI1aVhlaUx5azB0cDB6R1Q4Z3NnaXUzS1AzeVhsMFI0XzlyREw3OFo5QXJXQWU4bVZCZDhha1p0YzdvckRnamREdXNwcGxJejZqaFpvWFMyXzVhLWlYY0tHZTdkUTlzaU1TSDFMWWxyOVFnVGV2Vi1UWWktRVpyWWlLeUkycmRobjRYcEtpWUhQY0lweVhFZHVTeUkwOG1iQ2ZGLUxiQnJnZzBtSTNLTU5fc2xUdkNBaURTUG5RaDU0bi1HZHRLNmdQeV9nTWFtZGV1Z2o3TGI3N1RIQzctczZVRm1lYnhj?oc=5"
+        },
+        {
           "title": "Preview: Wuthering Waves Version 4.0 looks to be the perfect time to jump into Kuro Games’ hit ARPG - Pocket Gamer",
           "summary": "Preview: Wuthering Waves Version 4.0 looks to be the perfect time to jump into Kuro Games’ hit ARPG Pocket Gamer",
           "confidence": "中",
@@ -260,8 +274,8 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTVh4ZmJzX0pVZ2tGbG9zNmFVV0tDR3dYbThqbzQ3NTR0WUhqZlJkWVlUUTdYMExHZnFEWUZQZzZTS2loa25Td3V4M1hmNVRuV1k3SWYzYVk?oc=5"
         },
         {
-          "title": "《鳴潮》4.0 版本12/22上線！新聯邦開放、安娜與露希爾登場，隧鎧能飛能潛！ - JUKSY 街星",
-          "summary": "《鳴潮》4.0 版本12/22上線！新聯邦開放、安娜與露希爾登場，隧鎧能飛能潛！ JUKSY 街星",
+          "title": "《鳴潮》4.0版12/22上線！新角色安娜、露希爾登場！ - JUKSY 街星",
+          "summary": "《鳴潮》4.0版12/22上線！新角色安娜、露希爾登場！ JUKSY 街星",
           "confidence": "中",
           "date": "2026-12-14",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jeVRuSmZFX1pvdjhTamJ2Nl9vcnVYSVZXSHpQc1NELWZXdjg2a1R0dE9Ib0F4WU5adG52U0s4dHBfRmlaSm1xQVBtbUw?oc=5"
@@ -272,20 +286,6 @@
           "confidence": "中",
           "date": "2026-12-14",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04YzA1WWF1ZEFVMlc2MnlaaEtpX0ZLMW1abGpwMlpZS1lUd3FuMWFYa1RXRzlwR3RxY3E0Q1BrYzV3Uzk4NDRaYnBrTVdLV0N1TGVKVVVUaS0?oc=5"
-        },
-        {
-          "title": "Wuthering Waves Version 4.0 Reveals New Region, Resonators, & Cyberpunk: Edgerunners Return - Simulation Daily",
-          "summary": "Wuthering Waves Version 4.0 Reveals New Region, Resonators, & Cyberpunk: Edgerunners Return Simulation Daily",
-          "confidence": "中",
-          "date": "2026-12-12",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TZDQwSGROMzJKV2N4eHp5TFJVRnRzUVJsWVE4a1B5bUF3WjVVYTR0VWpJclpoU3YxS0RZV21zOWhpTU4wblcxZXVLYUM0dVRIUXRIWVREdzVLblowNVdUTjhqdlBzWWYxcV9QWV9BeG9ERDdPUWRn?oc=5"
-        },
-        {
-          "title": "Wuthering Waves Tops 120M Downloads, Details Version 4.0 - FullCleared",
-          "summary": "Wuthering Waves Tops 120M Downloads, Details Version 4.0 FullCleared",
-          "confidence": "中",
-          "date": "2026-12-12",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDlheVJBbjJaRlBKT2dfcFpvc2h0dTg1OXF3NXMzdWdLUXV1ODhxanA4UWhoR3VPS1o5QVhBaTU0ajMxeUtld1Y2Qk5pNGNscURFLVlWUzROQVpvMV9jTjBwSFhoc0xhTlByaGVkcHYtX1dKcWNvTkdBdk9QZERINnR6UXhrY042TzNIUDVn?oc=5"
         }
       ]
     },
@@ -318,6 +318,20 @@
       ],
       "leaks": [
         {
+          "title": "買布丁送限定虛寶！《明日方舟：終末地》攜手統一布丁12月23日登場 北中南快閃活動同步公開 - 上報Up Media",
+          "summary": "買布丁送限定虛寶！《明日方舟：終末地》攜手統一布丁12月23日登場 北中南快閃活動同步公開 上報Up Media",
+          "confidence": "中",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vWTVVQ0ZLdnVmSm1IYktVT2s3VWZKT1VSOHgwSWpjVGVDbDNWMXFoTGstXzJRSHJFMlFuQ1RNZGRJMTRSdTMyUE9ONHpsWTIyaXpDa2NmREprNDVGQVE?oc=5"
+        },
+        {
+          "title": "Collect This Free Arknights: Endfield Character Before Updating For Version 2.0 - TheGamer",
+          "summary": "Collect This Free Arknights: Endfield Character Before Updating For Version 2.0 TheGamer",
+          "confidence": "中",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEh4YnlZSkRRaUt0WWFjLWdwZWhSaEFCZ1dDcmJBOGhyc1RRSE82TnNvMWpEU3k5RVlNRTdSVVZEelUzbm9KTV8tRWNQZE82bDZ2ZlZNWWlqSkFzdlNYR2RkanpibGUtdE9pSzU1U0FSdV9sZjN3bFN3elZXTUVmTnRzUnE3RXNTcVpLWjZTX1NMbnU4Q0tacm1DaFpjYWZEWjFSWnhBV3VhMnctbld5TEhJaw?oc=5"
+        },
+        {
           "title": "《明日方舟：終末地》聯動統一布丁 12 月 23 日開跑 台北台中高雄辦快閃活動 - Ludens Media",
           "summary": "《明日方舟：終末地》聯動統一布丁 12 月 23 日開跑 台北台中高雄辦快閃活動 Ludens Media",
           "confidence": "中",
@@ -337,20 +351,6 @@
           "confidence": "中",
           "date": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGNzalJnaTJnX2VXQnI2cnpvU2M5R293dC1GT3gzVTJiUE0yaE9uT1FZaEo0MWpiRkYzSm8wZE96TUVCSDVRbWllSUpGWndHc1NJMF81dEY2eG5sQm8wRjJuLWFJeDB6TWxUUkZQeGFyai1yNGtyc1I4SEE5cHFpZ3FlOElPcjlGOVEwZkxKUQ?oc=5"
-        },
-        {
-          "title": "《明日方舟：終末地》2.0新預告公開 華法琳變成擅長治療（物理）的羅德島主人 - 4Gamers",
-          "summary": "《明日方舟：終末地》2.0新預告公開 華法琳變成擅長治療（物理）的羅德島主人 4Gamers",
-          "confidence": "中",
-          "date": "2026-12-12",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNm5nWk90NTIycVNIbG54dUh0YVFnbWJySVpQd0FRVXFRWk05aHNHM3dkTU1jSWhLS1hFR0lRX0ItVmtPZmNUc1V0RktYQWR2ZzFEWGRWRkIzc3hLR01SWGQ4RmtUSTJuZFFtR1ZmQjRWLTZRaXBvWC1zZHgxMm8yLTZwTHR4N01mc0k0STVoUDFCVHJrZmdTVG5yYjhOUXpTd0E?oc=5"
-        },
-        {
-          "title": "New Trailer Revealed for Upcoming Version 2.0 Update for Arknights: Endfield - Netto's Game Room",
-          "summary": "New Trailer Revealed for Upcoming Version 2.0 Update for Arknights: Endfield Netto's Game Room",
-          "confidence": "中",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUh3d2xXN0VFYjJDa1RyY1BieURlVm02NElEemJPVGFqa0c4TGNKRjZ3dUQ0R3EwekFkaU9EM0dWZkRLSzh3Q3lUX2pzblVTc0JETGQ3bTN5Mzc4YmJYNTRqeXk0ZWFpbWR1dE5oYkVjYm9nV3dFWGo0amY1dm9XUG0wOA?oc=5"
         },
         {
           "title": "Arknights: Endfield 2.0 Banner Leaks: Warfarin, M3 & Namtch - GamsGo",
@@ -390,13 +390,6 @@
       ],
       "leaks": [
         {
-          "title": "NTE 1.5 Leaks: Elyms & Exe Banners, Kits & Release Date - GamsGo",
-          "summary": "NTE 1.5 Leaks: Elyms & Exe Banners, Kits & Release Date GamsGo",
-          "confidence": "中",
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RTjBpYlZsZ3c4eHJiWXMyTXNsRFRrX09uUnFWN2JPX1VvY1JPc3NadXhWNFp4QU9HelZiZ3R3WEFxY25yYkotREZPakxncjl5eG9kYQ?oc=5"
-        },
-        {
           "title": "All current and future banners in Neverness to Everness - Dot Esports",
           "summary": "All current and future banners in Neverness to Everness Dot Esports",
           "confidence": "中",
@@ -430,6 +423,13 @@
           "confidence": "中",
           "date": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0JnRDk5SE5iOGRfTlRkcWFSRjdMcHJiRERuWDJGb0t2ZVZGRHBkcExlQUVkNlZ5dDBZbEszV3ZEeWpTaE81ZFo1VjlXRVh3eWRYNlJIN2FBNG9hV0R5X0s2MGNVZWh1d2ZOU05JY1RxcGo3TlVseHRfNmFjcGtNbUpueVZlT3p3QUQ3ZTljUmp2SGZmeFlxd29aR0tXYUk3?oc=5"
+        },
+        {
+          "title": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 - GNN 新聞網",
+          "summary": "《異環》全新角色「Exe」登場 攜手台灣「燒肉 Smile」及香港「東京淺草炸雞 KARAYAMA」推出期間限定聯名活動 GNN 新聞網",
+          "confidence": "中",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZRkM1dzNhcXdrQkdhRmVEWDZ3UXl6cEVQWFRyY0JOSEg5RExWWEgxWjZJUGxnZkRSUDd4Z2lIZ3FjV2ZMVjduM251dHZHaGtOWlh0R3l5S1Y?oc=5"
         }
       ]
     },
