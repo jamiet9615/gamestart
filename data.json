@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:47:25",
+  "updated_at": "2026-12-22 14:02:20",
   "games": {
     "genshin": {
       "versions": [
@@ -29,6 +29,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "浪跡浮塵裡，步天為我歌",
+          "summary": "活動開始:0 結束:0 「…你真的要下山？好吧…就按你之前的安排，丹藥和書籍分給削月和理水，花草也由他們打理，你的山間洞府則由我徹底封閉，其中還能用的機關物件，我也會收走，但歌塵…唉，罷了，進城也好…人間歸離復歸離，借一浮生逃浮生…若是有空，我會去看你的。」 ——在許久之前，與某位仙人的道別 ◆姓名：萍末 ◆稱號：結璘照心 ◆歌塵浪市真君 ◆神之眼：水 ◆命之座：甘露瓶座 「這可是姥姥說的！」 當孩子們的爭吵陷入僵局，誰也說服不了誰時，總是會有失去耐心——或者處於劣勢——的孩子，試圖用這句話來終止這場爭論。 但是，或許孩子們會認可那位老奶奶的權威，但看著同伴強行繃起的嘴角，和因",
+          "confidence": "高",
+          "date": "2026-12-22",
+          "url": "https://www.hoyolab.com/article/47903316"
+        },
         {
           "title": "「幽境危戰」活動：紊亂地脈挑戰",
           "summary": "活動開始:0 結束:0 〓活動獎勵〓 〓活動時間〓 整體活動時間：2026/12/23 10:00 - 2027/01/26 03:59 紊亂爆發期：2026/12/23 10:00 - 2027/01/02 03:59 〓參與條件〓 冒險等階≥20級 且完成魔神任務：序章·第三幕「巨龍與自由之歌」 ※先完成魔神任務「危途疑蹤」體驗更佳。 〓活動說明〓 ● 挑戰玩法：旅行者需要選擇一種難度進行挑戰。進入挑戰後，需要連續完成三場限時戰鬥，在限定時間內擊敗所有敵人。三場戰鬥均完成後，即視為挑戰成功。 ● 難度：由簡至難分為「普通」、「進階」、「困難」、「險惡」、「無畏」、「絕境」。",
@@ -63,13 +70,6 @@
           "confidence": "高",
           "date": "2026-12-17",
           "url": "https://www.hoyolab.com/article/47832778"
-        },
-        {
-          "title": "V7.3遊戲更新修復與優化說明",
-          "summary": "活動開始:0 結束:0 親愛的旅行者： 為了給旅行者帶來更好的遊戲體驗，開發團隊會根據各位旅行者的意見回饋，對遊戲不斷地進行最佳化調整，修復已發現的各類問題。 〓已知問題〓 1.7.3版本更新後，部分 vivo 品牌的裝置在啟動遊戲時，會出現異常黑邊。遇到相關問題的旅行者，請至遊戲內從螢幕畫面左側向內滑動，打開遊戲側邊欄，並於「遊戲魔盒」-「遊戲工具」-「遊戲超解析度」中選擇「原始畫質」，即可暫時解決問題（遊戲側邊欄可以至行動裝置系統的「設定」中開啟「遊戲魔盒」後，打開「側滑開啟」選項即可）。",
-          "confidence": "高",
-          "date": "2026-12-16",
-          "url": "https://www.hoyolab.com/article/47820217"
         }
       ]
     },
@@ -102,6 +102,20 @@
       ],
       "leaks": [
         {
+          "title": "二相樂園遊夢記",
+          "summary": "活動開始:0 結束:0 一場本該悠閒的度假，邂逅一次始料未及的危機：塵靈席捲樂園，異鄉的旅客和她們的「嗯呢」同伴誤入失控的舞台，一場跨界合奏曲也即將奏響…… ※詳情可參閱遊戲內公告。",
+          "confidence": "高",
+          "date": "2026-12-22",
+          "url": "https://www.hoyolab.com/article/47903289"
+        },
+        {
+          "title": "4.8版本更新維護預告",
+          "summary": "活動開始:0 結束:0 您好，開拓者： 4.8版本預先下載於2026/12/21 14:00 (UTC+8)開啟，開拓者可提前下載部分資源，在版本更新維護結束後可更快進入遊戲。 此外，列車組預計於2026/12/23 06:00 (UTC+8)進行版本更新維護，維護完成後將更新至4.8版本「來自膠捲的旅客」。 維護期間無法登入遊戲，請開拓者留意遊戲時間。維護完成後需要更新用戶端，遊戲檔案較大，建議開拓者在Wi-Fi環境下更新。 ▌ 更新時間",
+          "confidence": "高",
+          "date": "2026-12-21",
+          "url": "https://www.hoyolab.com/article/47893861"
+        },
+        {
           "title": "「來自膠捲的旅客」任務說明",
           "summary": "活動開始:0 結束:0 終末幻影再度到訪，命運的脅迫如影隨形。異象深處，另一片銀河的旅者正期盼著你的到來…… ▌開放時間 2026/12/23 4.8版本更新後永久開放 ▌開放條件 開拓等級達到21級 ※4.8版本期間，本內容可透過「終末視界」功能提前體驗。 ※建議開拓者完成開拓任務「二相樂園」-「此刻，將群星付之一笑」後體驗本內容。 ▌任務獎勵",
           "confidence": "高",
@@ -128,20 +142,6 @@
           "confidence": "高",
           "date": "2026-12-19",
           "url": "https://www.hoyolab.com/article/47867689"
-        },
-        {
-          "title": "「來自膠捲的旅客」4.8版本速覽",
-          "summary": "活動開始:0 結束:0 開拓者好呀！一起來看看4.8版本即將開啟的新活動吧！",
-          "confidence": "高",
-          "date": "2026-12-19",
-          "url": "https://www.hoyolab.com/article/47867192"
-        },
-        {
-          "title": "《崩壞：星穹鐵道》走近星穹——「耀嘉音：是嘉音，也是佳音」",
-          "summary": "活動開始:0 結束:0 據說神明在創造銀河的最後一天說：「要佳音！」於是，耀嘉音就誕生了。 ※戰鬥展示具體數值僅供參考，請開拓者以上線版本為準。 中文CV： 嘰米——刘北辰 知更鳥——钱琛",
-          "confidence": "高",
-          "date": "2026-12-17",
-          "url": "https://www.hoyolab.com/article/47838673"
         }
       ]
     },
@@ -246,6 +246,20 @@
       ],
       "leaks": [
         {
+          "title": "鳴潮》4.0 新手與回鍋攻略：快速體驗去新聯邦、新手喚取、海歌重奏回歸條件、免費星聲（Wuthering Waves - Ludens Media",
+          "summary": "鳴潮》4.0 新手與回鍋攻略：快速體驗去新聯邦、新手喚取、海歌重奏回歸條件、免費星聲（Wuthering Waves Ludens Media",
+          "confidence": "中",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VWVRGektVNG1CWjZWTkxLeUwyNlUwY2Q3WDliaDlLS01ac3FOM0JEWnpFcE9wLUpmdDc5dHBxaFVGTVNJUVc0RkNQR25janpfYnAwZ1dYeUttLUV2aGsyUnAyNTZnZGxPUE9LRENacHJEbzd6Mml0S3ItUQ?oc=5"
+        },
+        {
+          "title": "What time will WuWa 4.0 maintenance start and end? (Wuthering Waves) - Sportskeeda",
+          "summary": "What time will WuWa 4.0 maintenance start and end? (Wuthering Waves) Sportskeeda",
+          "confidence": "中",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHcxYzlzUFB3MDZRNEFhMFRWN19sSjQwd2VmUUFsTHZDaVVfdGhGUWM5MjVNQXF1WS1xUUttSlZodnkzdVU5YUdkaGo2WmRENUhwVklNLVN2Yk41cUtZMW5VRkR4b1FhX0o4a2hKN2hHYzljQ3lBSmI5MEhnZG1pekFvVjNpOFA1dW91TlIxY2JyQkc0dG0xVWVtVTl0dw?oc=5"
+        },
+        {
           "title": "《鳴潮》4.0懶人包：12/22幾點更新？安娜、露希爾卡池時間、新聯邦解鎖方式一次看 - Yahoo新聞",
           "summary": "《鳴潮》4.0懶人包：12/22幾點更新？安娜、露希爾卡池時間、新聯邦解鎖方式一次看 Yahoo新聞",
           "confidence": "中",
@@ -272,20 +286,6 @@
           "confidence": "中",
           "date": "2026-12-14",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTVh4ZmJzX0pVZ2tGbG9zNmFVV0tDR3dYbThqbzQ3NTR0WUhqZlJkWVlUUTdYMExHZnFEWUZQZzZTS2loa25Td3V4M1hmNVRuV1k3SWYzYVk?oc=5"
-        },
-        {
-          "title": "《鳴潮》4.0 版本12/22上線！新聯邦開放、安娜與露希爾登場，隧鎧能飛能潛！ - JUKSY 街星",
-          "summary": "《鳴潮》4.0 版本12/22上線！新聯邦開放、安娜與露希爾登場，隧鎧能飛能潛！ JUKSY 街星",
-          "confidence": "中",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jeVRuSmZFX1pvdjhTamJ2Nl9vcnVYSVZXSHpQc1NELWZXdjg2a1R0dE9Ib0F4WU5adG52U0s4dHBfRmlaSm1xQVBtbUw?oc=5"
-        },
-        {
-          "title": "Wuthering Waves Version 4.0 Reveals New Region, Resonators, & Cyberpunk: Edgerunners Return - Simulation Daily",
-          "summary": "Wuthering Waves Version 4.0 Reveals New Region, Resonators, & Cyberpunk: Edgerunners Return Simulation Daily",
-          "confidence": "中",
-          "date": "2026-12-12",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TZDQwSGROMzJKV2N4eHp5TFJVRnRzUVJsWVE4a1B5bUF3WjVVYTR0VWpJclpoU3YxS0RZV21zOWhpTU4wblcxZXVLYUM0dVRIUXRIWVREdzVLblowNVdUTjhqdlBzWWYxcV9QWV9BeG9ERDdPUWRn?oc=5"
         }
       ]
     },
@@ -318,46 +318,46 @@
       ],
       "leaks": [
         {
+          "title": "Arknights: Endfield’s major new update is the right amount of bonkers - Polygon.com",
+          "summary": "Arknights: Endfield’s major new update is the right amount of bonkers Polygon.com",
+          "confidence": "中",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WdjZuN3JSWHBiXzVzX0ZGT1RTaC15bWJ0NUtRcXAzOTZpbDk0MU4tTHRrU1pXZXFpamQzUy1tajhFampwdHZkc08zNXdSaTBQYjRmN1NydHMwUXUtbmRwanU2Y3lRa0M3NUNfaFp5U0xVMnZDbm55cw?oc=5"
+        },
+        {
+          "title": "Arknights: Endfield 2.0 Preview-Raising the Bar for Free-to-Play RPGs - Yahoo Tech",
+          "summary": "Arknights: Endfield 2.0 Preview-Raising the Bar for Free-to-Play RPGs Yahoo Tech",
+          "confidence": "中",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTndBNmU5QnRNZFVoXzkwSGhkVXlhbUxuZVpSWUZReXp1ajdFQ3pvWUlIeDhIcjBqbFpMS3FrU3I5ZXNPNUdHSmVlY05fQmFpdGx0TVlrenZsUldNYVRCdnBVVkcxNDUydXVTcjJsVnJBS1JCU3JQeFFoMlhKajBkMFhPNkY4MFJCQ3FLdA?oc=5"
+        },
+        {
+          "title": "Arknights: Endfield Hands-On Preview With 2.0 - The Outerhaven",
+          "summary": "Arknights: Endfield Hands-On Preview With 2.0 The Outerhaven",
+          "confidence": "中",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjN2dHBJeTFSVlRzTVZrQ1JnZ1BxakZsRy0xUzI1UFFLNGlZdGtZYmtOZjdPMXBHUTNxTXpKWFBNRGtma1BBVkYwYjhIQmZHVjhnMGoxT2tVMFBoWENkOXQ4aDFwcTRYb1ZFODVkWWkxSi1kem1VLW1zcXAxUXAzSg?oc=5"
+        },
+        {
+          "title": "Arknights: Endfield 2.0 Hands-On Preview – From Factories to Farming - MonsterVine",
+          "summary": "Arknights: Endfield 2.0 Hands-On Preview – From Factories to Farming MonsterVine",
+          "confidence": "中",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KRTlOV3c1cDYtQ1FmaEszZ3hmMU93RXRiT1RKenU5TlR3MFZwVGt1YjBodGZYM1JfdWdiRXkwZXJCRmU0dVZJRjJiNDBGVWs4V2NzNldPVnhoRGVoamNhc1d1R1Q2STFvTnNoZkFKY0N2U2RIaVc2azc2WlA?oc=5"
+        },
+        {
+          "title": "'Arknights: Endfield' 2.0 expands horizon with predecessor ties - 게임메카",
+          "summary": "'Arknights: Endfield' 2.0 expands horizon with predecessor ties 게임메카",
+          "confidence": "中",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16eVlRSVc4Y3AyMURmb1NrVEhTTnYyazFFTnNKVVltUHJoNXRTLUZwWXZkdHMtcEx3ZWNraG5pV0lUU0p1X0tXSm8yNjh4ckppSjFuODByMGM1SGNn?oc=5"
+        },
+        {
           "title": "買布丁送限定虛寶！《明日方舟：終末地》攜手統一布丁12月23日登場 北中南快閃活動同步公開 - 上報Up Media",
           "summary": "買布丁送限定虛寶！《明日方舟：終末地》攜手統一布丁12月23日登場 北中南快閃活動同步公開 上報Up Media",
           "confidence": "中",
           "date": "2026-12-19",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vWTVVQ0ZLdnVmSm1IYktVT2s3VWZKT1VSOHgwSWpjVGVDbDNWMXFoTGstXzJRSHJFMlFuQ1RNZGRJMTRSdTMyUE9ONHpsWTIyaXpDa2NmREprNDVGQVE?oc=5"
-        },
-        {
-          "title": "Arknights: Endfield – Update 1.6: Sanctuary of Ink Screenshot 2 - Kotaku",
-          "summary": "Arknights: Endfield – Update 1.6: Sanctuary of Ink Screenshot 2 Kotaku",
-          "confidence": "中",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd29jZ1NHckY4cEpWWVU1aUJfdUpEeVd3VFlKQnRBc0RjbnU3MlZhd1BocnBGREw1RWJVcVAwZG50bUZPS2ZyMEJTYWNQUVRxRTVNWjhNRDlRQWk4MnZTY3JMMzM2NWdybXY2eTdoMkZHWHBmN0ZuMG1fS2h1c3l2c3B0ejNJd1VMeDYyUGt3?oc=5"
-        },
-        {
-          "title": "Collect This Free Arknights: Endfield Character Before Updating For Version 2.0 - TheGamer",
-          "summary": "Collect This Free Arknights: Endfield Character Before Updating For Version 2.0 TheGamer",
-          "confidence": "中",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEh4YnlZSkRRaUt0WWFjLWdwZWhSaEFCZ1dDcmJBOGhyc1RRSE82TnNvMWpEU3k5RVlNRTdSVVZEelUzbm9KTV8tRWNQZE82bDZ2ZlZNWWlqSkFzdlNYR2RkanpibGUtdE9pSzU1U0FSdV9sZjN3bFN3elZXTUVmTnRzUnE3RXNTcVpLWjZTX1NMbnU4Q0tacm1DaFpjYWZEWjFSWnhBV3VhMnctbld5TEhJaw?oc=5"
-        },
-        {
-          "title": "Rossi Build Guide - Weapons, Gear, & More - Endfield - Mobalytics",
-          "summary": "Rossi Build Guide - Weapons, Gear, & More - Endfield Mobalytics",
-          "confidence": "中",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02bzJObDZsYTdKRzg3bnlZZkY1WklsRUFUdXRBNGpjYmFYVWRwNmZjLVZkdjh2N1VNV194LWVUTHpldTRXTVdrN3QwckE5Vlg1aG9aZmVMSW1Qdnl5TlphcDdBcmdzLWQ5RURaNUtjUGN4NDMzUlZqWA?oc=5"
-        },
-        {
-          "title": "《明日方舟：終末地》攜手「統一布丁」展開跨界合作「布入終末地」甜蜜補給正式登場《Arknights: Endfield》 - GNN 新聞網",
-          "summary": "《明日方舟：終末地》攜手「統一布丁」展開跨界合作「布入終末地」甜蜜補給正式登場《Arknights: Endfield》 GNN 新聞網",
-          "confidence": "中",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92eXdycXkyT2dFd1FSbjVqbllOMjkwckxQeHlQREJRYnNwR0pMNjczUWVMVVFSSlUxRjNMNGdZXzdtc3JRX25neFhUOHpYbk41WUNaZk9rTnk?oc=5"
-        },
-        {
-          "title": "《明日方舟：終末地》×統一布丁合作12/23開跑 城市巡迴快閃活動插旗北中南 - 4Gamers",
-          "summary": "《明日方舟：終末地》×統一布丁合作12/23開跑 城市巡迴快閃活動插旗北中南 4Gamers",
-          "confidence": "中",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGNzalJnaTJnX2VXQnI2cnpvU2M5R293dC1GT3gzVTJiUE0yaE9uT1FZaEo0MWpiRkYzSm8wZE96TUVCSDVRbWllSUpGWndHc1NJMF81dEY2eG5sQm8wRjJuLWFJeDB6TWxUUkZQeGFyai1yNGtyc1I4SEE5cHFpZ3FlOElPcjlGOVEwZkxKUQ?oc=5"
         }
       ]
     },
@@ -397,11 +397,11 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NU0JRTE9JLTFoalduQks0dnJPT2gzZm5VaENhOHlHdjNTWnRrX1V3WnNGYzlKU1cyV0VRcm5lcXhXSXduSFc1aWEyTEJhZw?oc=5"
         },
         {
-          "title": "Nitsa Build Guide - Weapons, Gear, & More - NTE - Mobalytics",
-          "summary": "Nitsa Build Guide - Weapons, Gear, & More - NTE Mobalytics",
+          "title": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates - Pocket Gamer",
+          "summary": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates Pocket Gamer",
           "confidence": "中",
           "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15VlhjNXA1VEdLSnhpLUNjdk1pZk5teVhpSDZDQXpPRTlWYnZXNG1TcDFjcVRyWmd5NTFVUEExVDBYLUV6enpRVnNwNG1BZURTTnlUcFNWX2JTb3lJRF9qT015LXpkVUpYd0dYclVCdUpLbHFadWpMdWVJeHQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbk5sVkNZYUk1Q3c3TmhiWVJxUWhJc2Z3Q25TRUxlRjJId2JhLWVUemN6NVRmOWNZREhwSDR4d2RPbHRTSmdzVk44Rmp6bHV1M0hYTVBqUldERzZZM3otU1JQWHBKZ2M0MFZ2dFQ3Ni1YNzZ3ZmZRNQ?oc=5"
         },
         {
           "title": "All current and future banners in Neverness to Everness - Dot Esports",
