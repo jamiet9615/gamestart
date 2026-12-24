@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 13:25:21",
+  "updated_at": "2026-12-24 13:30:39",
   "games": {
     "genshin": {
       "versions": [
@@ -29,6 +29,13 @@
         }
       ],
       "leaks": [
+        {
+          "title": "成為更好的女僕，修習永不停歇！",
+          "summary": "活動開始:0 結束:0 作為宮廷女僕長，達妮卡不僅要維持至冬宮的整潔與秩序、處理繁雜的日常事務，還需要培訓預備女僕。 這一次，她計劃邀請各具專長的貴賓來到至冬交流經驗，得知消息的薇斯納率先開始了籌備…",
+          "confidence": "高",
+          "date": "2026-12-24",
+          "url": "https://www.hoyolab.com/article/47927318"
+        },
         {
           "title": "尋閒方寸，忘憂橘中",
           "summary": "活動開始:0 結束:0 「聽說青枰小友升至一品後，便因沉迷《忘憂集》而敗多勝少。不過依我看，她這樣倒是正途——畢竟勝負終歸只是片刻的榮辱，而『忘憂』二字，或許能留得久些。」 ——在與青枰對弈之後，侯章對接笏說道 「嗯，有道理。不過這番話若是在你這頭老鹿被小友逐之前說的，就更有道理了。」 ——接笏對侯章發言的回應 ◆姓名：青枰 ◆稱號：傾楸決弈 ◆「逐鹿派」掌門 ◆神之眼：冰 ◆命之座：木野狐座 若只論棋力，青枰通常不會首先進入人們的視線；可若是在街頭巷尾談及當世之棋手，她卻總是最先被提起的那一個。 她曾是有史以來最年輕的一品棋士之一。疏離寡言的外表之下，是攻勢如火的棋路——同輩",
@@ -63,13 +70,6 @@
           "confidence": "高",
           "date": "2026-12-20",
           "url": "https://www.hoyolab.com/article/47881218"
-        },
-        {
-          "title": "7.3版本奇才專欄徵集活動開啟，分享關卡見解贏得獎勵",
-          "summary": "活動開始:0 結束:0 你好，旅行者！ 7.3版本現已上線，分享關卡見解可以贏得原石和綺刻之楔哦！ 「活動時間」 2026年12月18日 - 1月26日 23:59 （UTC+8） 開獎時間：2月14日後在本活動貼文內更新獲獎名單 「參與方式」 1.點擊「發布按鈕」，選擇「奇才專欄」，新增關聯的「你想分享/解析的奇域」（注意：不同伺服器的關卡GUID不一樣哦~）。 2.上傳圖文、影片等，並附加「#千星趣遊」標籤。 ps：若作品涉及多個奇域，須新增全部奇域；未新增奇域和話題，將無法進入評審流程哦。",
-          "confidence": "高",
-          "date": "2026-12-18",
-          "url": "https://www.hoyolab.com/article/47857299"
         }
       ]
     },
@@ -102,6 +102,20 @@
       ],
       "leaks": [
         {
+          "title": "節日祝福接力：留言傳暖意，賀卡贏好禮",
+          "summary": "活動開始:0 結束:0 節日的鈴聲即將響起，這個冬天，你想把祝福送給誰，又想許下怎樣的願望？ 艾蓮已經準備好了第一份節日祝福。接住這份心意，把你的祝福傳給下一位開拓者，讓溫暖在留言間傳遞吧！ 你也可以製作一張節日賀卡，為喜歡的角色或自己送上祝福。參與節日祝福接力或賀卡投稿，就有機會贏得星瓊或禮物卡獎勵！ 【活動時間】 2026年12月24日12:00 - 2027年1月3日23:59（UTC+8） 活動一：艾蓮的第一份祝福",
+          "confidence": "高",
+          "date": "2026-12-24",
+          "url": "https://www.hoyolab.com/article/47927320"
+        },
+        {
+          "title": "歡迎來到千星城 | 異常事物收容須知",
+          "summary": "活動開始:0 結束:0 閱讀本須知即代表您承認異容所的物理存在。請勿在未授權區域討論本檔案內容。 為了您的█/█穩定性與物理完整性，請嚴格遵守█/█/█/█。不遵守規則者，將視為「自願接受收容測試」。 祝您在異容所度過安全的一天。 ✧ 最終解釋權歸狸狸週刊所有 ✧ ✧ 如有雷同，阿哈全責 ✧",
+          "confidence": "高",
+          "date": "2026-12-24",
+          "url": "https://www.hoyolab.com/article/47926825"
+        },
+        {
           "title": "4.8版本「來自膠捲的旅客」版本更新說明",
           "summary": "活動開始:0 結束:0 終末幻影再度到訪，命運的脅迫如影隨形。異象深處，另一片銀河的旅者正期盼著你的到來…… 您好，開拓者： 歡迎來到4.8版本「來自膠捲的旅客」！ ▌更新及補償說明 4.8版本的持續時間為4.8版本更新後 - 2027/02/01 06:00 (UTC+8)。 ■更新時間 2026/12/23 06:00 (UTC+8)開始，預計5個小時完成。 ■補償說明 ● 停服更新補償 補償內容：星瓊×300",
           "confidence": "高",
@@ -123,25 +137,11 @@
           "url": "https://www.hoyolab.com/article/47912836"
         },
         {
-          "title": "【有獎活動】《崩壞：星穹鐵道》×《絕區零》聯動攻略討論活動",
-          "summary": "活動開始:0 結束:0 來自膠捲的旅客 終末幻影再度到訪，命運的脅迫如影隨形。異象深處，另一片銀河的旅者正期盼著你的到來…… 《崩壞：星穹鐵道》×《絕區零》聯動現已上線，誠邀各位開拓者參與攻略討論活動，分享關於艾蓮與耀佳音的培養思路、實戰搭配與隊伍配置，協助隊伍發揮最大潛力！參與討論，即有機會贏得25美元禮品卡！ 立即參與：https://hoyo.link/k6onRXyJV",
+          "title": "「銀河躍遷計畫」測試招募提醒",
+          "summary": "活動開始:0 結束:0 《崩壞：星穹鐵道》「銀河躍遷計畫」即將展開新一輪的小規模刪檔保密測試，於2026/12/28 09:59 (UTC+8)前成功報名「銀河躍遷計畫」的開拓者，將有機會獲得本次保密測試的測試資格。 ※先前已加入過「銀河躍遷計畫」的開拓者，無需重複報名。 ※ 後續召募相關通知煩請開拓者留意遊戲內郵件。 >>點此報名銀河躍遷計畫<< 由於測試階段的內容都處於開發中狀態，我們需要參與「銀河躍遷計畫」的開拓者對測試內容完全保密，不以任何形式（包括但不限於截圖、實況和影片等形式）對外洩露。",
           "confidence": "高",
           "date": "2026-12-23",
-          "url": "https://www.hoyolab.com/article/47913650"
-        },
-        {
-          "title": "4.8版本活動躍遷（其一）",
-          "summary": "活動開始:0 結束:0 您好，開拓者： 《絕區零》聯動限定五星角色「艾蓮（毀滅•冰）」、「耀嘉音（同諧•量子）」與限定五星光錐「雨天請勿排班（毀滅）」、「閃亮如她（同諧）」躍遷成功機率限時提升，四星角色「娜塔莎（豐饒•物理）」、「佩拉（虛無•冰）」、「寒鴉（同諧•物理）」與四星光錐「別讓世界靜下來（智識）」、「決心如汗珠般閃耀（虛無）」、「兩個人的演唱會（存護）」躍遷成功機率限時提升，躍遷時間為2026/12/23 4.8版本更新後 - 2027/02/01 03:59（UTC+8）。限定五星角色「知更鳥•晴歌（記憶•風）」與限定五星光錐「你將起身歌唱（記憶）」將會復刻，躍遷時",
-          "confidence": "高",
-          "date": "2026-12-22",
-          "url": "https://www.hoyolab.com/article/47904098"
-        },
-        {
-          "title": "二相樂園遊夢記",
-          "summary": "活動開始:0 結束:0 一場本該悠閒的度假，邂逅一次始料未及的危機：塵靈席捲樂園，異鄉的旅客和她們的「嗯呢」同伴誤入失控的舞台，一場跨界合奏曲也即將奏響…… ※詳情可參閱遊戲內公告。",
-          "confidence": "高",
-          "date": "2026-12-22",
-          "url": "https://www.hoyolab.com/article/47903289"
+          "url": "https://www.hoyolab.com/article/47915375"
         }
       ]
     },
@@ -174,6 +174,20 @@
       ],
       "leaks": [
         {
+          "title": "【🎁有獎活動】2026我的《絕區零》年度四圖",
+          "summary": "活動開始:0 結束:0 親愛的繩匠，拿起相機或畫筆，記錄今年在《絕區零》的美好體驗吧！ 【參與方式】 加上Hashtag #2026我的絕區零年度四圖，並透過以下任一方式發表作品，都可視為成功參與： a.在本文留言區分享作品 b.在個人主頁中發表 【活動提示】 以下《絕區零》相關內容均可參與投稿： 1. 由本人創作的插畫/漫畫/貼圖/實拍影像等 2. 在遊戲內透過截圖/拍攝功能創作的作品 【活動獎勵】 嗯呢系列邦布絨毛吊飾 伊埃斯 × 100 【活動時間】",
+          "confidence": "高",
+          "date": "2026-12-24",
+          "url": "https://www.hoyolab.com/article/47927319"
+        },
+        {
+          "title": "【《絕區零》×《崩壞：星穹鐵道》聯動】Discord特別活動現已開啟！",
+          "summary": "活動開始:0 結束:0 前往《絕區零》官方Discord，完成帳號綁定，即可獲得抽獎資格，有機會贏得菲林及周邊獎勵！ 立即參與： https://hoyo.link/cFdjxhzIC 【帳號綁定獎勵】 完成帳號綁定，即可獲得30菲林及專屬身分組！ 【活動時間】 2026年12月23日 - 2027年1月6日 【抽獎獎池】 【絕區零官方】幕間光影系列 金屬徽章（隨機）：50人 菲林x30：300人 菲林x200：50人",
+          "confidence": "高",
+          "date": "2026-12-23",
+          "url": "https://www.hoyolab.com/article/47918093"
+        },
+        {
           "title": "生日快樂普羅米婭｜非你莫屬",
           "summary": "活動開始:0 結束:0 「普羅米婭，這個生日禮物，你一定會滿意的！嘿嘿……」 「讓我來……幫你……嘿咻……戴上試試……」 「唔……這個頭套的造型好奇特，而且……」 「還有一種熟悉的感覺……是我的錯覺嗎？」",
           "confidence": "高",
@@ -200,20 +214,6 @@
           "confidence": "高",
           "date": "2026-12-21",
           "url": "https://www.hoyolab.com/article/47893134"
-        },
-        {
-          "title": "「『嗯呢』從天降」活動說明",
-          "summary": "活動開始:0 結束:0 【活動時間】 2026/12/23 10:00 - 2027/01/12 03:59（伺服器時間） 【參與條件】 繩網等級≥5級，完成主線序章「兔與繩」並解鎖「活動」功能後即可參與。 【活動說明】 「『嗯呢』從天降」活動期間，累計登入7天即可獲得[邦布券]×10！",
-          "confidence": "高",
-          "date": "2026-12-21",
-          "url": "https://www.hoyolab.com/article/47893013"
-        },
-        {
-          "title": "🎁《絕區零》×《崩壞：星穹鐵道》趣味定格幀",
-          "summary": "活動開始:0 結束:0 當開拓之旅途經新艾利都，來自不同世界的大家會碰撞出怎樣的火花呢？快來參與活動，定格趣味瞬間吧！ 參與方式 1. 追蹤官方帳號 2. 擷取GIF圖片分享到留言區 活動獎勵 《絕區零》×《崩壞：星穹鐵道》聯動周邊禮包 x60，內含： 影畫系列 雙片壓克力吊飾 艾蓮 x1 影畫系列 雙片壓克力吊飾 耀嘉音 x1 光錐系列壓克力吊飾 夜色流光溢彩 x1 光錐系列壓克力吊飾 只需等待 x1 活動時間",
-          "confidence": "高",
-          "date": "2026-12-19",
-          "url": "https://www.hoyolab.com/article/47871431"
         }
       ]
     },
@@ -246,6 +246,20 @@
       ],
       "leaks": [
         {
+          "title": "【開箱】《鳴潮》拼暖結冬願 線下活動 與新聯邦共鳴者們共度聖誕佳節吧！ - Paradaily",
+          "summary": "【開箱】《鳴潮》拼暖結冬願 線下活動 與新聯邦共鳴者們共度聖誕佳節吧！ Paradaily",
+          "confidence": "中",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVWlCN3NUM3RhSFFvcF9fZE93OUhkc0FtdWtWem9SbkQ0LVlyZ2o1akVtdGtPU0Y4NUI3dEJfbDhKMG80aF9uMTR3ZzZHSGU3VkwtVXRMaW41OUJHQWJ4M1NMRjcyYTVyRTliUmhscEwxbzQ?oc=5"
+        },
+        {
+          "title": "Wuthering Waves Version 4.0 Launches With Free Radiant Tide, Crystal Solvent And Discord Quests - GameFragger.com",
+          "summary": "Wuthering Waves Version 4.0 Launches With Free Radiant Tide, Crystal Solvent And Discord Quests GameFragger.com",
+          "confidence": "中",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaG9fTlFsZzhpMHBlVFNzSmJtV0NONHJzOXVBMTlJTGJLU3lka1hBdlRnbWtmVldFaDhuQk5rYVZnejdiVzJoM1U5dDNESDFuSHp0V3NDWmpCM3R2NUVlMnVsS1RLYm1WdUlBMDFRMWVjeFJoVDFXelJwMkhpaU5xRHJteFprZnNKeHhBS0RMRnRybTNIN3lTdGplX1JGeHFLa052LXJBcTJIc1pOUGdtTk5zU2x6QUhiaDRhT0piVXczelozNVRUelZIZmtiU1pUcVVKWndmdTdaQk5iQTBHYVMtRFVkZw?oc=5"
+        },
+        {
           "title": "《鳴潮》4.0版本12月22日上線 新區域、Strider機甲與水下區域登場 - 品傳媒",
           "summary": "《鳴潮》4.0版本12月22日上線 新區域、Strider機甲與水下區域登場 品傳媒",
           "confidence": "中",
@@ -272,20 +286,6 @@
           "confidence": "中",
           "date": "2026-12-18",
           "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPd1N1MElleFpkNWVUQU1MRzdoZTJQbWJOV0MxbVVvaFdaVTRHMVVoQ2Q5QVNfdHkySEhHczVsMGM1QXZLaFgwb3dibzRwc04yX25tSnZObDVNLUZiTVBqckplSGxzaVYxdGVxNDdGUjBPcGNmSFk1Y25wSTRhdEF5MldsRktGaUctX2c2cHIza2pLX0dmR0l1NmFsSEZxUmFRNmU5TmQtZU1tb0RJVmJQeWRqWW1EWGFHc29ZZ2d2YklEMWIxa1ZpWW5SVW9QclA5cllCSUJiTVY1T2RQTV9CRDVSVXZpc2NlZzlBdjhTc2ZPLU9Ld01GclVXUklOSHBVbVd5RFpaVjRGSnVTcnluUG5oQVI1aVhlaUx5azB0cDB6R1Q4Z3NnaXUzS1AzeVhsMFI0XzlyREw3OFo5QXJXQWU4bVZCZDhha1p0YzdvckRnamREdXNwcGxJejZqaFpvWFMyXzVhLWlYY0tHZTdkUTlzaU1TSDFMWWxyOVFnVGV2Vi1UWWktRVpyWWlLeUkycmRobjRYcEtpWUhQY0lweVhFZHVTeUkwOG1iQ2ZGLUxiQnJnZzBtSTNLTU5fc2xUdkNBaURTUG5RaDU0bi1HZHRLNmdQeV9nTWFtZGV1Z2o3TGI3N1RIQzctczZVRm1lYnhj?oc=5"
-        },
-        {
-          "title": "Wuthering Waves Simulsys Leak: Release Date, Kit & Pull Guide - GamsGo",
-          "summary": "Wuthering Waves Simulsys Leak: Release Date, Kit & Pull Guide GamsGo",
-          "confidence": "中",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tTVZhbUY4MjVNZl9DbE0tRHJZSkhuR2txZzhHb3YwTENGRF96aDdqWDQ1bkdDX0w1M0UzbWV5eDBDaHJfZG82V1hrZ0NrVk11dDRoZmZXcTVlOEdrcUE?oc=5"
-        },
-        {
-          "title": "Wuthering Waves Version 4.0 Embers of the Everbright - GameSpace.com",
-          "summary": "Wuthering Waves Version 4.0 Embers of the Everbright GameSpace.com",
-          "confidence": "中",
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWJ4MUNsTW1FT0t2eXQ1bjRHdGlGSHR0Z3NfUXBBVGVfX0hqV0xmalBTRzhQaEx2M2xCV3hockV6V0FqU25SV09BNTV0ZjdoRTFHSGhwNmoxd00xSEJVVVBFQWJVR01TWkQtOVgzR3lEVWRjQTNXSnQ1M3RIclBLVTFjS3NHc09UamIzeTFWSTgxWkV4bzhkZg?oc=5"
         }
       ]
     },
@@ -318,11 +318,18 @@
       ],
       "leaks": [
         {
-          "title": "《明日方舟：終末地》攜手《流浪地球3》聯動！活動玩法、場景、裝飾物品一次看！ - JUKSY 街星",
-          "summary": "《明日方舟：終末地》攜手《流浪地球3》聯動！活動玩法、場景、裝飾物品一次看！ JUKSY 街星",
+          "title": "《明日方舟：終末地》聯動《流浪地球3》！玩法、場景、裝飾物品登場！ - JUKSY 街星",
+          "summary": "《明日方舟：終末地》聯動《流浪地球3》！玩法、場景、裝飾物品登場！ JUKSY 街星",
           "confidence": "中",
           "date": "2026-12-23",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZeVRaYkQwMWc0WGJQdGhsMTFyUlZ2Nk55N3FvbnR6UEdNYUVBYjZEZkp5SjZKR3NFLW9uLXlDU3ZJYTJZTjUyTWpUVlI?oc=5"
+        },
+        {
+          "title": "統一布丁跨界《明日方舟：終末地》！買3入組送限定虛寶貼紙，布丁控玩家快衝！ - JUKSY 街星",
+          "summary": "統一布丁跨界《明日方舟：終末地》！買3入組送限定虛寶貼紙，布丁控玩家快衝！ JUKSY 街星",
+          "confidence": "中",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42RFdnSkpOWWpqdXQ5SG05dHAxY1d2d1FMMF9JVFBvRkNEc2FabHNTTlNNRlFqWDBBUDlTUzN3S1d6OUtscHRYM3JtNko?oc=5"
         },
         {
           "title": "Arknights: Endfield 2.0 preview and interview - a treat for OG Arknights fans and roguelike lovers - RPG Site",
@@ -351,13 +358,6 @@
           "confidence": "中",
           "date": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pMkU3VkxPR25vcHZ3WFU5aDFOcGdldUdmWl9Kb2pSUWFHU3YtX2dXVmxQUXB3cmVkdmFWMlBZbHJiYkltbDgzQUNVNlQ?oc=5"
-        },
-        {
-          "title": "Arknights: Endfield’s major new update is the right amount of bonkers - Polygon.com",
-          "summary": "Arknights: Endfield’s major new update is the right amount of bonkers Polygon.com",
-          "confidence": "中",
-          "date": "2026-12-22",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WdjZuN3JSWHBiXzVzX0ZGT1RTaC15bWJ0NUtRcXAzOTZpbDk0MU4tTHRrU1pXZXFpamQzUy1tajhFampwdHZkc08zNXdSaTBQYjRmN1NydHMwUXUtbmRwanU2Y3lRa0M3NUNfaFp5U0xVMnZDbm55cw?oc=5"
         }
       ]
     },
@@ -397,25 +397,11 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVRGw1elgyUGY5MG15Nk1QUDIzd3dFREdubFFoclRaVVpRNnZoc0lObDRsaV9YT0NHRjJlNzVDcTgxTlBSMkFmcUlzSkRWMGxtTGJhZXo1SkU?oc=5"
         },
         {
-          "title": "Is Nitsa worth pulling in NTE (Neverness to Everness)? - Sportskeeda",
-          "summary": "Is Nitsa worth pulling in NTE (Neverness to Everness)? Sportskeeda",
+          "title": "Version 1.6 Crimson Vows and Final Bows Update Notice - NTE",
+          "summary": "Version 1.6 Crimson Vows and Final Bows Update Notice NTE",
           "confidence": "中",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTRKWndIMkZmZmZKLVFzOVhLT3hyaG1yOG4tZFJLTWpBUkt2d3ktdDI3eVVfVFVKY05ib2FnSVZBbUI5eDNlMWNqN1BFRkxNa0lRLUQ4cEozaG8xYmV2eTZUQ3BJWktUSDdIcVFLeVlLTnVQNmpGTktHWVRFYnpZaks0SnBFQ0tjUFgzdg?oc=5"
-        },
-        {
-          "title": "What time will NTE 1.6 maintenance start and end? (Neverness to Everness) - Sportskeeda",
-          "summary": "What time will NTE 1.6 maintenance start and end? (Neverness to Everness) Sportskeeda",
-          "confidence": "中",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRFhpc1FOUWEybmM5LWlsb2FJUzdqM2JNcEdUb1JPSU5uYjlMU0ZIMDlsR1BqTmhMbnNRbjNwNzRGNkNfQmZSNE8zejhhVzNaVUVuVXVxR1VDSk5sV1IwQlJQdmlFOHNJTGRnaGI3a0UyZTV4VHB5eElZVmlzb1o5RzRhTDA1a0ZiMjE5ZjlGSDVfZ1BzMmp0UXZmZ0VzRXJh?oc=5"
-        },
-        {
-          "title": "《異環》1.6 版本「緋願的終幕曲」上線 全新劇情與 S 級角色「妮夏」同步登場",
-          "summary": "《異環》於今（12/23）推出 1.6 版本「緋願的終幕曲」，全新角色「妮夏」正式登場，並同步開放全新劇情「嘉年華不妙夜」，邀請鑒定師深入噗卡樂園，揭開隱藏其中的異象謎團。此外，本次改版也帶來多項全新玩法、載具及大世界互動道具，更釋出 2.0 版本角色預告，為後續更新揭開序幕。 &n....",
-          "confidence": "中",
-          "date": "2026-12-23",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317311"
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jVm1aUUFlZVJCS0NpVzhQcHNELTJlSVNIU3F2YzFZRG9pTVI1VjdHWFdlaUx2S1FfOHpxbTFUdU5tYjRWbk1NNUFfWHl1aWRuTUU1YkFhelVaLVpfTzR6Qm81UDcyYWFWQ2p5YzJ6dFNRWjdMaXhVVVpUZEp0SEE?oc=5"
         },
         {
           "title": "Nte 1.5 Release Time & Countdown (Neverness to Everness) - IMDb",
@@ -430,6 +416,20 @@
           "confidence": "中",
           "date": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbk5sVkNZYUk1Q3c3TmhiWVJxUWhJc2Z3Q25TRUxlRjJId2JhLWVUemN6NVRmOWNZREhwSDR4d2RPbHRTSmdzVk44Rmp6bHV1M0hYTVBqUldERzZZM3otU1JQWHBKZ2M0MFZ2dFQ3Ni1YNzZ3ZmZRNQ?oc=5"
+        },
+        {
+          "title": "NTE codes December 2026 - Eurogamer.net",
+          "summary": "NTE codes December 2026 Eurogamer.net",
+          "confidence": "中",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWDVJUEVNUV9IN1pDbnhvek1wd0NSalZIaUpsa05rcGZYendsRFJ1dEhJQndhXzJTTFJvQzIzVF84QXQtRllPb0IyeWVZZllDQS05cjZ2N053NDl3OWtHS0dTWnlvbXh2?oc=5"
+        },
+        {
+          "title": "Nitsa Build Guide - Weapons, Gear, & More - NTE - Mobalytics",
+          "summary": "Nitsa Build Guide - Weapons, Gear, & More - NTE Mobalytics",
+          "confidence": "中",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15VlhjNXA1VEdLSnhpLUNjdk1pZk5teVhpSDZDQXpPRTlWYnZXNG1TcDFjcVRyWmd5NTFVUEExVDBYLUV6enpRVnNwNG1BZURTTnlUcFNWX2JTb3lJRF9qT015LXpkVUpYd0dYclVCdUpLbHFadWpMdWVJeHQ?oc=5"
         }
       ]
     },
