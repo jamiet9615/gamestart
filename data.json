@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:30:39",
+  "updated_at": "2026-12-25 13:14:15",
   "games": {
     "genshin": {
       "versions": [
@@ -102,11 +102,25 @@
       ],
       "leaks": [
         {
+          "title": "星旅留影 | 「請接受我的登台邀請。」",
+          "summary": "活動開始:0 結束:0 致 我的老朋友： 希望與歡笑的舞台已準備就緒，請接受我的登台邀請。 與你合作的魔術一直以來都很完美， 而今天你又會帶來怎樣的驚喜呢？我很期待～ 阿哈",
+          "confidence": "高",
+          "date": "2026-12-25",
+          "url": "https://www.hoyolab.com/article/47933869"
+        },
+        {
           "title": "節日祝福接力：留言傳暖意，賀卡贏好禮",
           "summary": "活動開始:0 結束:0 節日的鈴聲即將響起，這個冬天，你想把祝福送給誰，又想許下怎樣的願望？ 艾蓮已經準備好了第一份節日祝福。接住這份心意，把你的祝福傳給下一位開拓者，讓溫暖在留言間傳遞吧！ 你也可以製作一張節日賀卡，為喜歡的角色或自己送上祝福。參與節日祝福接力或賀卡投稿，就有機會贏得星瓊或禮物卡獎勵！ 【活動時間】 2026年12月24日12:00 - 2027年1月3日23:59（UTC+8） 活動一：艾蓮的第一份祝福",
           "confidence": "高",
           "date": "2026-12-24",
           "url": "https://www.hoyolab.com/article/47927320"
+        },
+        {
+          "title": "「星空劇場4」活動音樂OST正式上線",
+          "summary": "活動開始:0 結束:0 開拓者，您好： 《崩壞：星穹鐵道》全新活動音樂專輯《星空劇場4》現已正式上線！ 專輯共收錄了31首由HOYO-MiX音樂團隊為《崩壞：星穹鐵道》創作的原聲音樂。 歡迎各位開拓者前往聆聽。 https://bfan.link/tckjct42061z",
+          "confidence": "高",
+          "date": "2026-12-24",
+          "url": "https://www.hoyolab.com/article/47928233"
         },
         {
           "title": "歡迎來到千星城 | 異常事物收容須知",
@@ -128,20 +142,6 @@
           "confidence": "高",
           "date": "2026-12-23",
           "url": "https://www.hoyolab.com/article/47913275"
-        },
-        {
-          "title": "【星瓊獎勵】參與《崩壞：星穹鐵道》×《絕區零》聯動討論 贏星瓊",
-          "summary": "活動開始:0 結束:0 Mi～開拓者好！ 《崩壞：星穹鐵道》×《絕區零》聯動正式開啟，登入遊戲即可領取限定五星角色「耀嘉音」！ 聯動活動「嗯呢」樂園交響！開啟，開拓者來與「艾蓮」和「耀嘉音」一起，完成一場跨界合奏曲吧！ 參與活動必得個人主頁背景+頭像框，還有機會獲得星瓊獎勵！ 參與方式 活動期間，開拓者在本貼文留言區分享出你在二相樂園為「艾蓮」或「耀嘉音」拍攝的照片 活動獎勵 【星瓊獎勵】隨機選擇120人發放60星瓊獎勵 活動期間，留言區蒐集的照片數量達到2999條，所有參與活動的開拓者將獲得「艾蓮」個人主頁背景",
-          "confidence": "高",
-          "date": "2026-12-23",
-          "url": "https://www.hoyolab.com/article/47912836"
-        },
-        {
-          "title": "「銀河躍遷計畫」測試招募提醒",
-          "summary": "活動開始:0 結束:0 《崩壞：星穹鐵道》「銀河躍遷計畫」即將展開新一輪的小規模刪檔保密測試，於2026/12/28 09:59 (UTC+8)前成功報名「銀河躍遷計畫」的開拓者，將有機會獲得本次保密測試的測試資格。 ※先前已加入過「銀河躍遷計畫」的開拓者，無需重複報名。 ※ 後續召募相關通知煩請開拓者留意遊戲內郵件。 >>點此報名銀河躍遷計畫<< 由於測試階段的內容都處於開發中狀態，我們需要參與「銀河躍遷計畫」的開拓者對測試內容完全保密，不以任何形式（包括但不限於截圖、實況和影片等形式）對外洩露。",
-          "confidence": "高",
-          "date": "2026-12-23",
-          "url": "https://www.hoyolab.com/article/47915375"
         }
       ]
     },
@@ -174,11 +174,25 @@
       ],
       "leaks": [
         {
+          "title": "《絕區零》3.5版本「在我們的時代裡」前瞻特別節目預告",
+          "summary": "活動開始:0 結束:0 親愛的繩匠： 《絕區零》3.5版本「在我們的時代裡」前瞻特別節目，將於12月30日19:30（UTC+8）正式開啟！ 羅斯凱利法的黎明再至，為慶祝落成紀念日，沉寂許久的歌姬回歸獻唱～！ 盛大的慶典期間，《麗都時報》卻頻頻爆出駭人聽聞的報導！？ 幕後記者們還將會來到本期節目現場，為大家帶來更多「獨家爆料」！ 節目直播期間也將發放限定兌換碼福利，繩匠們記得準時收看，不要錯過～ 預先訂閱《絕區零》官方直播頻道： YouTube>>",
+          "confidence": "高",
+          "date": "2026-12-25",
+          "url": "https://www.hoyolab.com/article/47938925"
+        },
+        {
           "title": "【🎁有獎活動】2026我的《絕區零》年度四圖",
           "summary": "活動開始:0 結束:0 親愛的繩匠，拿起相機或畫筆，記錄今年在《絕區零》的美好體驗吧！ 【參與方式】 加上Hashtag #2026我的絕區零年度四圖，並透過以下任一方式發表作品，都可視為成功參與： a.在本文留言區分享作品 b.在個人主頁中發表 【活動提示】 以下《絕區零》相關內容均可參與投稿： 1. 由本人創作的插畫/漫畫/貼圖/實拍影像等 2. 在遊戲內透過截圖/拍攝功能創作的作品 【活動獎勵】 嗯呢系列邦布絨毛吊飾 伊埃斯 × 100 【活動時間】",
           "confidence": "高",
           "date": "2026-12-24",
           "url": "https://www.hoyolab.com/article/47927319"
+        },
+        {
+          "title": "歲末將至｜聚光燈之外",
+          "summary": "活動開始:0 結束:0 久違的假期，還是好好休息比較重要，不是嗎？ 可是今天的大明星們也—— 「伊芙～別忙啦，快過來！你看你都沒空吃你帶回來的餡餅派啦～張嘴，啊——」 「唔——好、好吧……不過，小姐你就別再惦記通告和行程了……」 「不愧是寰宇聞名的明星歌者，知更鳥小姐，就算來到異界，也還是兢兢業業對待每一份『工作』。」 「別打趣我了，卡芙卡女士……對了，導演託人送來了一份點心，說是節日賀禮，等我看完劇本，要不要一起嚐嚐？」 感謝畫師 Daniel Deng 邓奕铭的作品！",
+          "confidence": "高",
+          "date": "2026-12-24",
+          "url": "https://www.hoyolab.com/article/47930226"
         },
         {
           "title": "【《絕區零》×《崩壞：星穹鐵道》聯動】Discord特別活動現已開啟！",
@@ -200,20 +214,6 @@
           "confidence": "高",
           "date": "2026-12-23",
           "url": "https://www.hoyolab.com/article/47913651"
-        },
-        {
-          "title": "「滿格音浪大作戰」活動說明",
-          "summary": "活動開始:0 結束:0 【活動時間】 2026/12/23 10:00 - 2027/01/12 03:59（伺服器時間） 【參與條件】 繩網等級≥20級，完成主線第一章·幕間後即可參與。 【活動說明】 • 活動期間，繩匠可以前往綺夢度假村與邦布們對話，操控音樂設備，開啟邦布音樂時刻！ • 活動期間，將逐天解鎖不同歌曲，共有5首歌曲，每首歌曲分為「簡單」、「困難」兩種模式，繩匠需要根據音樂節奏，順利完成演出。 • 完成活動，即可獲得[菲林]、[邦布券]和各類養成材料獎勵。",
-          "confidence": "高",
-          "date": "2026-12-21",
-          "url": "https://www.hoyolab.com/article/47893246"
-        },
-        {
-          "title": "「星途赴約」活動說明",
-          "summary": "活動開始:0 結束:0 【活動時間】 2026/12/23 10:00 - 2027/01/12 03:59（伺服器時間） 【參與條件】 繩網等級≥5級，完成主線序章「兔與繩」並解鎖「活動」功能後即可參與。 【活動說明】 • 「星途赴約」活動期間，累計登入7天即可獲贈[菲林]×240、繩匠配飾[「帕姆」趴趴]等獎勵！",
-          "confidence": "高",
-          "date": "2026-12-21",
-          "url": "https://www.hoyolab.com/article/47893134"
         }
       ]
     },
@@ -246,11 +246,25 @@
       ],
       "leaks": [
         {
+          "title": "Wuthering Waves 4.1 Banner Leaks: Amethyst, Cairn & Reruns - GamsGo",
+          "summary": "Wuthering Waves 4.1 Banner Leaks: Amethyst, Cairn & Reruns GamsGo",
+          "confidence": "中",
+          "date": "2026-12-25",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjaEhFQmI2S3lwU0sycGVCVjJtbFNOTU4xX1dUQk9VcmtaVkstVlZQU1JxVWpMSzlrNWU0RmF6bnlCVzhNZUg5dlU4LTczZHk5TF9kUkVzWmRkYnJYTE0xSXVtUmE?oc=5"
+        },
+        {
           "title": "【開箱】《鳴潮》拼暖結冬願 線下活動 與新聯邦共鳴者們共度聖誕佳節吧！ - Paradaily",
           "summary": "【開箱】《鳴潮》拼暖結冬願 線下活動 與新聯邦共鳴者們共度聖誕佳節吧！ Paradaily",
           "confidence": "中",
           "date": "2026-12-24",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLVWlCN3NUM3RhSFFvcF9fZE93OUhkc0FtdWtWem9SbkQ0LVlyZ2o1akVtdGtPU0Y4NUI3dEJfbDhKMG80aF9uMTR3ZzZHSGU3VkwtVXRMaW41OUJHQWJ4M1NMRjcyYTVyRTliUmhscEwxbzQ?oc=5"
+        },
+        {
+          "title": "Wuthering Waves Version 4.0 Out Now With New Federation Region And Strider Mechsuit - The Otaku's Study",
+          "summary": "Wuthering Waves Version 4.0 Out Now With New Federation Region And Strider Mechsuit The Otaku's Study",
+          "confidence": "中",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTFvM3hXY3dicXRYRnVHMWRCcFR5QkcwS1ZrbTNsZ0QyVHhsR0tNM3h1ZkRTZExDVWMzWmhkbWRsUWxQZXJnYjY0bUlHbE5CS0JuY0hLaE1PUXpvRm02SHp1emxVSDFBaWJPeWhZeGhvMzlDdTlSRWZQSktCVTN4MGlVcmwtV0xLdDVWd2FwSWxHenZJVXFZdEl1T19JcEdRbE8zWnJtcE9Uc0E?oc=5"
         },
         {
           "title": "Wuthering Waves Version 4.0 Launches With Free Radiant Tide, Crystal Solvent And Discord Quests - GameFragger.com",
@@ -272,20 +286,6 @@
           "confidence": "中",
           "date": "2026-12-22",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VWVRGektVNG1CWjZWTkxLeUwyNlUwY2Q3WDliaDlLS01ac3FOM0JEWnpFcE9wLUpmdDc5dHBxaFVGTVNJUVc0RkNQR25janpfYnAwZ1dYeUttLUV2aGsyUnAyNTZnZGxPUE9LRENacHJEbzd6Mml0S3ItUQ?oc=5"
-        },
-        {
-          "title": "What time will WuWa 4.0 maintenance start and end? (Wuthering Waves) - Sportskeeda",
-          "summary": "What time will WuWa 4.0 maintenance start and end? (Wuthering Waves) Sportskeeda",
-          "confidence": "中",
-          "date": "2026-12-22",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHcxYzlzUFB3MDZRNEFhMFRWN19sSjQwd2VmUUFsTHZDaVVfdGhGUWM5MjVNQXF1WS1xUUttSlZodnkzdVU5YUdkaGo2WmRENUhwVklNLVN2Yk41cUtZMW5VRkR4b1FhX0o4a2hKN2hHYzljQ3lBSmI5MEhnZG1pekFvVjNpOFA1dW91TlIxY2JyQkc0dG0xVWVtVTl0dw?oc=5"
-        },
-        {
-          "title": "《鳴潮》4.0懶人包：12/22幾點更新？安娜、露希爾卡池時間、新聯邦解鎖方式一次看 - Yahoo新聞",
-          "summary": "《鳴潮》4.0懶人包：12/22幾點更新？安娜、露希爾卡池時間、新聯邦解鎖方式一次看 Yahoo新聞",
-          "confidence": "中",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPd1N1MElleFpkNWVUQU1MRzdoZTJQbWJOV0MxbVVvaFdaVTRHMVVoQ2Q5QVNfdHkySEhHczVsMGM1QXZLaFgwb3dibzRwc04yX25tSnZObDVNLUZiTVBqckplSGxzaVYxdGVxNDdGUjBPcGNmSFk1Y25wSTRhdEF5MldsRktGaUctX2c2cHIza2pLX0dmR0l1NmFsSEZxUmFRNmU5TmQtZU1tb0RJVmJQeWRqWW1EWGFHc29ZZ2d2YklEMWIxa1ZpWW5SVW9QclA5cllCSUJiTVY1T2RQTV9CRDVSVXZpc2NlZzlBdjhTc2ZPLU9Ld01GclVXUklOSHBVbVd5RFpaVjRGSnVTcnluUG5oQVI1aVhlaUx5azB0cDB6R1Q4Z3NnaXUzS1AzeVhsMFI0XzlyREw3OFo5QXJXQWU4bVZCZDhha1p0YzdvckRnamREdXNwcGxJejZqaFpvWFMyXzVhLWlYY0tHZTdkUTlzaU1TSDFMWWxyOVFnVGV2Vi1UWWktRVpyWWlLeUkycmRobjRYcEtpWUhQY0lweVhFZHVTeUkwOG1iQ2ZGLUxiQnJnZzBtSTNLTU5fc2xUdkNBaURTUG5RaDU0bi1HZHRLNmdQeV9nTWFtZGV1Z2o3TGI3N1RIQzctczZVRm1lYnhj?oc=5"
         }
       ]
     },
@@ -397,6 +397,13 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVRGw1elgyUGY5MG15Nk1QUDIzd3dFREdubFFoclRaVVpRNnZoc0lObDRsaV9YT0NHRjJlNzVDcTgxTlBSMkFmcUlzSkRWMGxtTGJhZXo1SkU?oc=5"
         },
         {
+          "title": "Is Nitsa worth pulling in NTE (Neverness to Everness)? - Sportskeeda",
+          "summary": "Is Nitsa worth pulling in NTE (Neverness to Everness)? Sportskeeda",
+          "confidence": "中",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTRKWndIMkZmZmZKLVFzOVhLT3hyaG1yOG4tZFJLTWpBUkt2d3ktdDI3eVVfVFVKY05ib2FnSVZBbUI5eDNlMWNqN1BFRkxNa0lRLUQ4cEozaG8xYmV2eTZUQ3BJWktUSDdIcVFLeVlLTnVQNmpGTktHWVRFYnpZaks0SnBFQ0tjUFgzdg?oc=5"
+        },
+        {
           "title": "Version 1.6 Crimson Vows and Final Bows Update Notice - NTE",
           "summary": "Version 1.6 Crimson Vows and Final Bows Update Notice NTE",
           "confidence": "中",
@@ -411,25 +418,18 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NU0JRTE9JLTFoalduQks0dnJPT2gzZm5VaENhOHlHdjNTWnRrX1V3WnNGYzlKU1cyV0VRcm5lcXhXSXduSFc1aWEyTEJhZw?oc=5"
         },
         {
-          "title": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates - Pocket Gamer",
-          "summary": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates Pocket Gamer",
-          "confidence": "中",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbk5sVkNZYUk1Q3c3TmhiWVJxUWhJc2Z3Q25TRUxlRjJId2JhLWVUemN6NVRmOWNZREhwSDR4d2RPbHRTSmdzVk44Rmp6bHV1M0hYTVBqUldERzZZM3otU1JQWHBKZ2M0MFZ2dFQ3Ni1YNzZ3ZmZRNQ?oc=5"
-        },
-        {
-          "title": "NTE codes December 2026 - Eurogamer.net",
-          "summary": "NTE codes December 2026 Eurogamer.net",
-          "confidence": "中",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWDVJUEVNUV9IN1pDbnhvek1wd0NSalZIaUpsa05rcGZYendsRFJ1dEhJQndhXzJTTFJvQzIzVF84QXQtRllPb0IyeWVZZllDQS05cjZ2N053NDl3OWtHS0dTWnlvbXh2?oc=5"
-        },
-        {
           "title": "Nitsa Build Guide - Weapons, Gear, & More - NTE - Mobalytics",
           "summary": "Nitsa Build Guide - Weapons, Gear, & More - NTE Mobalytics",
           "confidence": "中",
           "date": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15VlhjNXA1VEdLSnhpLUNjdk1pZk5teVhpSDZDQXpPRTlWYnZXNG1TcDFjcVRyWmd5NTFVUEExVDBYLUV6enpRVnNwNG1BZURTTnlUcFNWX2JTb3lJRF9qT015LXpkVUpYd0dYclVCdUpLbHFadWpMdWVJeHQ?oc=5"
+        },
+        {
+          "title": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates - Pocket Gamer",
+          "summary": "Interview: Hotta Studio discusses Neverness to Everness' TGA nomination and upcoming updates Pocket Gamer",
+          "confidence": "中",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mbk5sVkNZYUk1Q3c3TmhiWVJxUWhJc2Z3Q25TRUxlRjJId2JhLWVUemN6NVRmOWNZREhwSDR4d2RPbHRTSmdzVk44Rmp6bHV1M0hYTVBqUldERzZZM3otU1JQWHBKZ2M0MFZ2dFQ3Ni1YNzZ3ZmZRNQ?oc=5"
         }
       ]
     },
