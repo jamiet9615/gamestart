@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:59:25",
+  "updated_at": "2026-12-28 13:29:03",
   "games": {
     "genshin": {
       "versions": [
@@ -174,6 +174,27 @@
       ],
       "leaks": [
         {
+          "title": "代理人機制介紹｜卡芙卡篇",
+          "summary": "活動開始:0 結束:0 更新即將完成…… 資料庫中已收錄代理人【卡芙卡】的戰鬥相關資訊，主要內容解析完畢，請查收。 「準備好了嗎？該開始『狩獵』了。」",
+          "confidence": "高",
+          "date": "2026-12-28",
+          "url": "https://www.hoyolab.com/article/47969531"
+        },
+        {
+          "title": "《絕區零》卡芙卡角色展示｜蛛絲馬跡",
+          "summary": "活動開始:0 結束:0 「遺世獨立的開篇、從容華麗的轉折、藏鋒於影的反差——如果這是一幕短劇，肯定能迷住所有的觀眾！」 「可是——我們的那位主角，去哪裡了？」 ▼YouTube",
+          "confidence": "高",
+          "date": "2026-12-28",
+          "url": "https://www.hoyolab.com/article/47969320"
+        },
+        {
+          "title": "非賣品影像｜卡芙卡",
+          "summary": "活動開始:0 結束:0 「這座世界的劇情，又會如何鋪開呢……」",
+          "confidence": "高",
+          "date": "2026-12-27",
+          "url": "https://www.hoyolab.com/article/47961979"
+        },
+        {
           "title": "生日快樂萊特｜比力，乾杯！",
           "summary": "活動開始:0 結束:0 「萊特老弟，看起來有段時間沒練了啊。」 「前輩，勝負就在一瞬間，我要是你，可不會在這時候分心挑釁——別忘了，輸的人可要老老實實戴上塑膠王冠和假鼻子，站到台上高歌一曲。」 「等等，之前可沒說過啊！再說那本來就是你這個壽星該做的吧！」",
           "confidence": "高",
@@ -193,27 +214,6 @@
           "confidence": "高",
           "date": "2026-12-26",
           "url": "https://www.hoyolab.com/article/47950272"
-        },
-        {
-          "title": "《麗都導覽·Vlog版》",
-          "summary": "活動開始:0 結束:0 「歡迎麗都新星——卡芙卡女士與知更鳥小姐，為我們帶來精彩的城市漫步短片！」 「她們的旅行還在繼續！若有意合作，請聯絡……」 「——奇怪了，那兩位……沒有留下過任何聯絡方式嗎？」 ▼YouTube",
-          "confidence": "高",
-          "date": "2026-12-26",
-          "url": "https://www.hoyolab.com/article/47950054"
-        },
-        {
-          "title": "《絕區零》官方Discord全球成員突破百萬！",
-          "summary": "活動開始:0 結束:0 親愛的繩匠： 《絕區零》官方Discord Server現已突破1000000名全球成員！ 感謝每一位繩匠的陪伴與支持，也希望大家都能在這裡度過愉快的時光——參與社群討論、發現有趣的內容、分享遊戲體驗，並結識新朋友。 目前，《絕區零》Discord Server已支援九種語言，還會定期舉辦社群活動，帶來平台專屬福利與驚喜內容。 歡迎更多繩匠加入我們，一起探索新艾利都、分享熱愛，並創造更多屬於這個社群的難忘瞬間！ 加入《絕區零》官方 Discord Server >>>",
-          "confidence": "高",
-          "date": "2026-12-25",
-          "url": "https://www.hoyolab.com/article/47942553"
-        },
-        {
-          "title": "長日終盡｜影像檔案紀錄分享",
-          "summary": "活動開始:0 結束:0 為繩匠帶來了3.4版本影像檔案桌布，歡迎繩匠下載使用～ ▼更多桌布 https://hoyo.link/hUZdQ7k8b ——歡迎來到新艾利都！——",
-          "confidence": "高",
-          "date": "2026-12-25",
-          "url": "https://www.hoyolab.com/article/47942054"
         }
       ]
     },
@@ -318,6 +318,13 @@
       ],
       "leaks": [
         {
+          "title": "Arknights: Endfield 2.0: Devs Address Factory Feedback, Rhodes Island Reunion & What’s Next - IGN India",
+          "summary": "Arknights: Endfield 2.0: Devs Address Factory Feedback, Rhodes Island Reunion & What’s Next IGN India",
+          "confidence": "中",
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeHpUY1RSQjZnRTJNYVdjaEZLbXN2TElOMnYyX3pYcEgzLUpmVzR6RzZyb3JGRVRyZWlmWkNhazBFbFlPS1QzRWFUeklOeDhkdTFzRWMxRUVoR3o5bURnUWhEZDA1NHdkSjJUd3dRejZZQm53N1RpekpuUTE3Um5IaFQxcW1Zd3dZVjV0UDNLMHZ3UXBBNVl1WjBELWVzelM2MVJiMmMtcGlpd3VFRmZ5QjZrVjZOMnZ5Wkp4aHk4MVZKM3hacE9aOA?oc=5"
+        },
+        {
           "title": "《明日方舟：終末地》攜手「統一布丁」展開跨界合作！ - https://news.omg.com.tw/",
           "summary": "《明日方舟：終末地》攜手「統一布丁」展開跨界合作！ https://news.omg.com.tw/",
           "confidence": "中",
@@ -330,13 +337,6 @@
           "confidence": "中",
           "date": "2026-12-23",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZeVRaYkQwMWc0WGJQdGhsMTFyUlZ2Nk55N3FvbnR6UEdNYUVBYjZEZkp5SjZKR3NFLW9uLXlDU3ZJYTJZTjUyTWpUVlI?oc=5"
-        },
-        {
-          "title": "統一布丁跨界《明日方舟：終末地》！買3入組送限定虛寶貼紙，布丁控玩家快衝！ - JUKSY 街星",
-          "summary": "統一布丁跨界《明日方舟：終末地》！買3入組送限定虛寶貼紙，布丁控玩家快衝！ JUKSY 街星",
-          "confidence": "中",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42RFdnSkpOWWpqdXQ5SG05dHAxY1d2d1FMMF9JVFBvRkNEc2FabHNTTlNNRlFqWDBBUDlTUzN3S1d6OUtscHRYM3JtNko?oc=5"
         },
         {
           "title": "Arknights: Endfield 2.0 Hands-On Preview - Steam Deck HQ",
@@ -390,6 +390,13 @@
       ],
       "leaks": [
         {
+          "title": "NTE codes December 2026 - Eurogamer.net",
+          "summary": "NTE codes December 2026 Eurogamer.net",
+          "confidence": "中",
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWDVJUEVNUV9IN1pDbnhvek1wd0NSalZIaUpsa05rcGZYendsRFJ1dEhJQndhXzJTTFJvQzIzVF84QXQtRllPb0IyeWVZZllDQS05cjZ2N053NDl3OWtHS0dTWnlvbXh2?oc=5"
+        },
+        {
           "title": "《異環》1.6 版本「緋願的終幕曲」上線全新劇情與S 級角色「妮夏」同步登場《Neverness to Everness》 - GNN 新聞網",
           "summary": "《異環》1.6 版本「緋願的終幕曲」上線全新劇情與S 級角色「妮夏」同步登場《Neverness to Everness》 GNN 新聞網",
           "confidence": "中",
@@ -402,13 +409,6 @@
           "confidence": "中",
           "date": "2026-12-23",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YQmFCREg1d1N0WVB3VE9UUElRLTF1MDl6WTB0eG9uTzFmNGt0S1c2eV80VTBrR3RiRGRkeEQxQkZ5cVhPMXh0SDJVVmRyS3BFRVd3bzhPbVZEUllTcUZNYm9FaF9zRXFGd0VPWG1vU3IxNHJxQUFmNHVFWS0?oc=5"
-        },
-        {
-          "title": "Is Nitsa worth pulling in NTE (Neverness to Everness)? - Sportskeeda",
-          "summary": "Is Nitsa worth pulling in NTE (Neverness to Everness)? Sportskeeda",
-          "confidence": "中",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTRKWndIMkZmZmZKLVFzOVhLT3hyaG1yOG4tZFJLTWpBUkt2d3ktdDI3eVVfVFVKY05ib2FnSVZBbUI5eDNlMWNqN1BFRkxNa0lRLUQ4cEozaG8xYmV2eTZUQ3BJWktUSDdIcVFLeVlLTnVQNmpGTktHWVRFYnpZaks0SnBFQ0tjUFgzdg?oc=5"
         },
         {
           "title": "Version 1.6 Crimson Vows and Final Bows Update Notice - NTE",
